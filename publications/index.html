@@ -3,22 +3,21 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#06080c">
-  <meta name="description" content="Publications and research outputs by Qisong Zhang (张启松), including DataEvolver (KDD 2026 Workshop Oral) and Traj-MCPO (ACM MM 2026 Under Review).">
+  <meta name="theme-color" content="#faf9f5">
+  <meta name="description" content="Publications and preprints by Qisong Zhang (张启松), including DataEvolver (KDD 2026 Workshop Oral), Panel2Page (AAAI 2027), GeoEdit++ (IEEE TMM), and Traj-MCPO (ACM MM).">
   <title>Publications — Qisong Zhang (张启松)</title>
   <link rel="canonical" href="https://kamisato520.github.io/publications/">
   <link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@300;400;500&family=Instrument+Serif:ital@0;1&family=Manrope:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/assets/css/cosmic.css?v=1">
-  <link rel="stylesheet" href="/assets/css/subpages.css?v=1">
-  <script src="/assets/js/i18n.js?v=1"></script>
+  <link rel="stylesheet" href="/assets/css/cosmic.css?v=2">
+  <link rel="stylesheet" href="/assets/css/subpages.css?v=2">
+  <script src="/assets/js/i18n.js?v=2"></script>
 </head>
 <body>
   <a class="skip-link" href="#main" data-i18n-en="Skip to content" data-i18n-zh="跳转至主要内容">Skip to content</a>
   <div class="page-progress" aria-hidden="true"><i data-page-progress></i></div>
-  <div class="noise" aria-hidden="true"></div>
   <header class="site-header" data-header>
     <nav class="nav-pill" aria-label="Primary navigation">
       <a class="monogram" href="/" aria-label="Qisong Zhang — home"><span>QZ</span></a>
@@ -37,6 +36,7 @@
       <button class="nav-toggle" type="button" aria-label="Open navigation" aria-expanded="false" data-nav-toggle><span></span><span></span></button>
     </nav>
   </header>
+
   <main id="main" class="subpage-main">
     <section class="subpage-hero" aria-labelledby="page-title">
       <div class="shell">
@@ -46,15 +46,17 @@
         </div>
         <h1 id="page-title" class="subpage-title reveal" data-i18n-en="Publications<br><em>library.</em>" data-i18n-zh="发表论文<br><em>学术文库。</em>">Publications<br><em>library.</em></h1>
         <div class="subpage-intro reveal">
-          <p data-i18n-en="Explore peer-reviewed workshop oral presentations, poster awards, and preprints in generative vision, trajectory alignment, and synthetic data engines." data-i18n-zh="浏览在生成式视觉、策略轨迹对齐与合成数据自演化引擎领域的学术论文、KDD Workshop Oral 报告与在审成果。">Explore peer-reviewed workshop oral presentations, poster awards, and preprints in generative vision, trajectory alignment, and synthetic data engines.</p>
+          <p data-i18n-en="Explore publications in generative vision, visual narrative generation (Panel2Page), geometric editing (GeoEdit++), trajectory alignment (Traj-MCPO), and synthetic data engines (DataEvolver)." data-i18n-zh="浏览在生成式视觉、多格视觉叙事生成（Panel2Page）、几何图像编辑（GeoEdit++）、策略轨迹对齐（Traj-MCPO）与合成数据自演化引擎（DataEvolver）领域的学术论文与在审成果。">Explore publications in generative vision, visual narrative generation (Panel2Page), geometric editing (GeoEdit++), trajectory alignment (Traj-MCPO), and synthetic data engines (DataEvolver).</p>
           <div class="subpage-route">
             <a href="#library" data-i18n-en="Browse all ↓" data-i18n-zh="浏览列表 ↓">Browse all ↓</a>
             <a href="https://arxiv.org/abs/2605.01789" target="_blank" rel="noreferrer">arXiv:2605.01789 ↗</a>
+            <a href="https://openreview.net/forum?id=oVLrUiY4wY" target="_blank" rel="noreferrer">Panel2Page OpenReview ↗</a>
             <a href="/projects/dataevolver.html" data-i18n-en="DataEvolver Story ↗" data-i18n-zh="DataEvolver 深度解读 ↗">DataEvolver Story ↗</a>
           </div>
         </div>
       </div>
     </section>
+
     <section class="publication-library" id="library" aria-labelledby="library-title">
       <div class="shell">
         <div class="library-toolbar" aria-label="Publication filters">
@@ -67,12 +69,13 @@
             <button class="filter-chip active" data-publication-filter="all" type="button" aria-pressed="true" data-i18n-en="All" data-i18n-zh="全部">All</button>
             <button class="filter-chip" data-publication-filter="2026" type="button" aria-pressed="false">2026</button>
             <button class="filter-chip" data-publication-filter="conference" type="button" aria-pressed="false" data-i18n-en="Conferences" data-i18n-zh="会议/Workshop">Conferences</button>
+            <button class="filter-chip" data-publication-filter="journal" type="button" aria-pressed="false" data-i18n-en="Journals" data-i18n-zh="期刊">Journals</button>
           </div>
         </div>
         <div class="library-meta">
           <div>
             <p class="eyebrow"><span></span><span data-i18n-en="Academic Record" data-i18n-zh="完整学术档案">Academic Record</span></p>
-            <p id="library-title" data-i18n-en="All papers are strictly aligned with authoritative LaTeX manuscripts, arXiv submissions, and project repositories." data-i18n-zh="所有论文信息均严格对照 LaTeX 源稿、arXiv 正式 PDF 与公开开源仓库核对。">All papers are strictly aligned with authoritative LaTeX manuscripts, arXiv submissions, and project repositories.</p>
+            <p id="library-title" data-i18n-en="All papers are strictly aligned with LaTeX manuscripts, OpenReview submissions, arXiv preprints, and project repositories." data-i18n-zh="所有论文信息均严格对照 OpenReview、LaTeX 源稿、arXiv 正式 PDF 与公开开源仓库核对。">All papers are strictly aligned with LaTeX manuscripts, OpenReview submissions, arXiv preprints, and project repositories.</p>
           </div>
           <span class="result-count" data-result-count aria-live="polite">Loading publications…</span>
         </div>
@@ -84,6 +87,7 @@
       </div>
     </section>
   </main>
+
   <footer class="site-footer shell">
     <a class="template-origin" href="https://github.com/zhuqinfeng1999/interactive-academic-portfolio" target="_blank" rel="noreferrer" aria-label="View the Spatialfolio template on GitHub">
       <span class="template-origin-icon" aria-hidden="true"></span>
@@ -95,8 +99,10 @@
       <span class="template-origin-arrow" aria-hidden="true">↗</span>
     </a>
     <div class="footer-links">
+
       <a href="mailto:2362589239@bupt.edu.cn">Email ↗</a>
       <a href="https://arxiv.org/abs/2605.01789" target="_blank" rel="noreferrer">arXiv ↗</a>
+      <a href="https://openreview.net/forum?id=oVLrUiY4wY" target="_blank" rel="noreferrer">OpenReview ↗</a>
       <a href="https://github.com/Kamisato520" target="_blank" rel="noreferrer">GitHub ↗</a>
     </div>
     <div class="footer-meta">
@@ -104,7 +110,7 @@
       <a href="#main" data-i18n-en="Back to top ↑" data-i18n-zh="返回顶部 ↑">Back to top ↑</a>
     </div>
   </footer>
-  <script src="/assets/js/cosmic.js?v=1" defer></script>
-  <script src="/assets/js/publications.js?v=1" defer></script>
+  <script src="/assets/js/cosmic.js?v=2" defer></script>
+  <script src="/assets/js/publications.js?v=2" defer></script>
 </body>
 </html>

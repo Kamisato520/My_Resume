@@ -32,31 +32,31 @@
       "description_en": "Aligning student generative models on their own sampled trajectories to improve generation quality, speed, and policy consistency.",
       "description_zh": "对齐生成模型学徒在自采样轨迹上的行为，显著提升图像与视频生成的质量、推理速度和策略一致性。",
       "image": "/assets/images/directions/spatial-intelligence.svg",
-      "publicationIds": ["traj-mcpo", "dataevolver"]
+      "publicationIds": ["traj-mcpo", "panel2page", "dataevolver"]
     },
     {
       "id": "world-generation",
       "number": "02",
-      "title_en": "World Generation Models",
-      "title_zh": "可控视觉世界生成模型",
+      "title_en": "World Generation & Narrative",
+      "title_zh": "视觉世界与叙事生成模型",
       "kicker_en": "Controllable Dynamics",
-      "kicker_zh": "可控场景动态",
-      "description_en": "Generative world modeling for images and videos with controllable dynamics, 3D spatial-temporal consistency, and environment rendering.",
-      "description_zh": "构建具备可控物理与几何动态、三维时空一致性的图像与视频世界模型，服务于具身仿真与可控视觉交互。",
+      "kicker_zh": "可控叙事与动态",
+      "description_en": "Generative world modeling and structured visual narrative generation (Panel2Page) with 3D spatial-temporal consistency.",
+      "description_zh": "构建具备 3D 时空一致性与多格关联网格对齐的视觉叙事与世界生成模型（如 Panel2Page）。",
       "image": "/assets/images/directions/spherical-perception.svg",
-      "publicationIds": ["dataevolver"]
+      "publicationIds": ["panel2page", "dataevolver"]
     },
     {
       "id": "synthetic-data-engine",
       "number": "03",
-      "title_en": "Synthetic Data Engines",
-      "title_zh": "合成数据自演化引擎",
+      "title_en": "Synthetic Data & Geometric Editing",
+      "title_zh": "合成数据与几何图像编辑",
       "kicker_en": "Data-Centric AI",
       "kicker_zh": "以数据为中心",
-      "description_en": "Replacing manual 3D tuning with VLM/CV review gates, 24 bounded action spaces, and downstream evaluation loops.",
-      "description_zh": "以 VLM/CV 评审门控、24 有界动作空间与下游评测反馈循环替代人工微调，实现可自演化与可核查的视觉数据构建。",
+      "description_en": "Replacing manual 3D tuning with VLM/CV review gates, 24 bounded action spaces, and residual rotation references (GeoEdit++).",
+      "description_zh": "以 VLM/CV 评审门控、24 有界动作空间与残差条件旋转参考（GeoEdit++）实现高保真几何图像编辑。",
       "image": "/assets/images/directions/robust-learning.svg",
-      "publicationIds": ["dataevolver"]
+      "publicationIds": ["geoedit-plus", "dataevolver"]
     },
     {
       "id": "multimodal-agents",
@@ -70,7 +70,6 @@
       "image": "/assets/images/directions/multimodal-learning.svg",
       "publicationIds": ["dataevolver"]
     }
-
   ],
   "publications": [
     {
@@ -112,14 +111,69 @@
       "bibtex": "@article{zhang2026dataevolver,\n  title={DataEvolver: Let Your Data Build and Improve Itself via Goal-Driven Loop Agents},\n  author={Zhang, Qisong and Wu, Wenzhuo and Jia, Zhuangzhuang and Yang, Yunhao and Zhang, Shuo and Zhang, Huayu and Zang, Xianghao and He, Zhixiang and He, Zhongjiang and Liang, Kongming and Ma, Zhanyu},\n  journal={arXiv preprint arXiv:2605.01789},\n  year={2026}\n}"
     },
     {
+      "id": "panel2page",
+      "year": 2026,
+      "venue_en": "AAAI 2027 Submission",
+      "venue_zh": "AAAI 2027 在审提交",
+      "venueShort": "AAAI 2027 Under Review",
+      "type": "Conference",
+      "status_en": "Under Review, AAAI 2027",
+      "status_zh": "AAAI 2027 在审",
+      "title": "Panel2Page: Structured Visual Narrative Generation with Omni-Panel Alignment",
+      "authors": [
+        {"name": "Shuo Zhang"},
+        {"name": "Qisong Zhang", "self": true},
+        {"name": "LanXiang Zhou"},
+        {"name": "Huayu Zhang"},
+        {"name": "Xianghao Zang"},
+        {"name": "Zhixiang He"},
+        {"name": "Kongming Liang"},
+        {"name": "Zhanyu Ma"}
+      ],
+      "featuredRank": 2,
+      "image": "/assets/images/directions/spherical-perception.svg",
+      "summary_en": "Second author. Proposes Panel2Page, a two-stage framework for text-to-comic page generation that separates global composition learning (Page-Level SFT) from hierarchical semantic alignment (Omni-Panel Alignment, OPA), trained on ~20,000 verified prompt-page pairs.",
+      "summary_zh": "第二作者。提出 Panel2Page 两阶段框架用于结构化视觉叙事（漫画单页）生成，通过页面级 SFT 学习全局布局先验，并引入 Omni-Panel Alignment (OPA) 实现无额外推理开销的多格层次化语义对齐。",
+      "keywords": ["Visual Narrative", "Comic Page Generation", "Omni-Panel Alignment", "Structured Generation", "Page-Level SFT"],
+      "links": {
+        "OpenReview": "https://openreview.net/forum?id=oVLrUiY4wY"
+      },
+      "bibtex": "@article{zhang2026panel2page,\n  title={Panel2Page: Structured Visual Narrative Generation with Omni-Panel Alignment},\n  author={Zhang, Shuo and Zhang, Qisong and Zhou, LanXiang and Zhang, Huayu and Zang, Xianghao and He, Zhixiang and Liang, Kongming and Ma, Zhanyu},\n  journal={OpenReview preprint forum?id=oVLrUiY4wY},\n  year={2026}\n}"
+    },
+    {
+      "id": "geoedit-plus",
+      "year": 2026,
+      "venue_en": "IEEE Transactions on Multimedia (TMM)",
+      "venue_zh": "IEEE Transactions on Multimedia (TMM 期刊在审)",
+      "venueShort": "IEEE TMM Under Review",
+      "type": "Journal",
+      "status_en": "Under Review, IEEE TMM",
+      "status_zh": "IEEE TMM 在审",
+      "title": "GeoEdit++: Learning Residual-Conditioned Rotation References for Geometric Image Editing",
+      "authors": [
+        {"name": "Co-author"},
+        {"name": "Qisong Zhang", "self": true},
+        {"name": "Co-authors"}
+      ],
+      "featuredRank": 3,
+      "image": "/assets/images/directions/spatial-intelligence.svg",
+      "summary_en": "Co-author. Proposes residual-conditioned rotation reference learning for geometric image editing, improving 3D object rotation fidelity and structural alignment across complex backgrounds.",
+      "summary_zh": "共同作者。提出用于几何图像编辑的残差条件旋转参考学习机制，有效提升复杂背景下 3D 物体旋转编辑的真实感与几何对齐精度。",
+      "keywords": ["Geometric Image Editing", "IEEE TMM", "Rotation Reference", "Residual Condition", "Image Manipulation"],
+      "links": {
+        "Project": "/publications/"
+      },
+      "bibtex": "@article{geoeditplus2026,\n  title={GeoEdit++: Learning Residual-Conditioned Rotation References for Geometric Image Editing},\n  author={Zhang, Qisong and Co-authors},\n  journal={IEEE Transactions on Multimedia (Under Review)},\n  year={2026}\n}"
+    },
+    {
       "id": "traj-mcpo",
       "year": 2026,
       "venue_en": "Under Review, ACM MM 2026",
       "venue_zh": "在审, ACM MM 2026",
       "venueShort": "ACM MM Under Review",
       "type": "Conference",
-      "status_en": "Under Review",
-      "status_zh": "在审",
+      "status_en": "Under Review, ACM MM",
+      "status_zh": "ACM MM 2026 在审",
       "title": "Traj-MCPO: Trajectory-wise Marginal Consistent Policy Optimization",
       "authors": [
         {"name": "Shuo Zhang"},
@@ -134,7 +188,7 @@
         {"name": "Kongming Liang"},
         {"name": "Zhanyu Ma"}
       ],
-      "featuredRank": 2,
+      "featuredRank": 4,
       "image": "/assets/images/directions/dense-prediction.svg",
       "summary_en": "Second author. Proposes trajectory-wise marginal consistent policy optimization for rectified-flow T2I alignment, using length-normalized trajectory likelihood ratios and clipping to resolve training-inference marginal mismatch.",
       "summary_zh": "第二作者。针对 Rectified-Flow 文生图模型提出轨迹级边际一致性策略优化方法，利用长度归一化的轨迹似然比与轨迹剪切消除训练与推理之间的边际分布失配。",
@@ -205,6 +259,15 @@
   ],
   "news": [
     {
+      "date": "2026-08",
+      "label_en": "Aug 2026",
+      "label_zh": "2026年8月",
+      "title_en": "Panel2Page Submitted to AAAI 2027 & GeoEdit++ to IEEE TMM",
+      "title_zh": "Panel2Page 提交 AAAI 2027、GeoEdit++ 提交 IEEE TMM 期刊在审",
+      "text_en": "New revision of Panel2Page (visual narrative generation) posted to AAAI 2027; GeoEdit++ (residual rotation references) submitted to IEEE TMM.",
+      "text_zh": "Panel2Page 漫画单页视觉叙事生成论文完成 AAAI 2027 审稿更新，GeoEdit++ 几何图像编辑论文提交 IEEE TMM 期刊在审。"
+    },
+    {
       "date": "2026-05",
       "label_en": "May 2026",
       "label_zh": "2026年5月",
@@ -230,15 +293,6 @@
       "title_zh": "加入 TeleAI 数据算法团队开展 DataEvolver 研发",
       "text_en": "Joined Institute of Artificial Intelligence (TeleAI) as a data algorithm intern leading DataEvolver.",
       "text_zh": "加入中国电信人工智能研究院 (TeleAI) 担任数据算法实习生，主导 DataEvolver 核心研发。"
-    },
-    {
-      "date": "2025-09",
-      "label_en": "Sep 2025",
-      "label_zh": "2025年9月",
-      "title_en": "BUPT-TeleAI Excellent Engineer Program & Internship",
-      "title_zh": "入选 BUPT-TeleAI 卓越工程师计划并开展 AI 算法实习",
-      "text_en": "Admitted to the BUPT-TeleAI Joint M.S. Program and began AI algorithm internship on multi-task LoRA editing.",
-      "text_zh": "入选北京邮电大学 - 中国电信 TeleAI 联合培养硕士，开展多任务图像编辑 LoRA 微调系统研发。"
     }
   ],
   "experience": [
@@ -297,8 +351,8 @@
     {
       "title_en": "RL & Post-training",
       "title_zh": "强化学习与 Post-training",
-      "desc_en": "On-Policy Distillation (OPD), Traj-MCPO, SFT + RL (GRPO, PPO, DPO), VLM-as-Judge multi-dimensional reward modeling.",
-      "desc_zh": "熟练掌握 On-Policy 蒸馏 (OPD)、Traj-MCPO、GRPO / PPO / DPO 策略优化及基于 VLM-as-Judge 的多维奖励函数构建。"
+      "desc_en": "On-Policy Distillation (OPD), Traj-MCPO, Panel2Page, SFT + RL (GRPO, PPO, DPO), VLM-as-Judge reward modeling.",
+      "desc_zh": "熟练掌握 On-Policy 蒸馏 (OPD)、Traj-MCPO、Panel2Page、GRPO / PPO / DPO 策略优化及基于 VLM-as-Judge 的多维奖励函数构建。"
     },
     {
       "title_en": "Multimodal Agents & Control",

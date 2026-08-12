@@ -3,14 +3,14 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#06080c">
-  <meta name="description" content="Qisong Zhang (张启松) — CV/AIGC Researcher at BUPT & TeleAI. Focused on On-Policy Distillation (OPD), World Generation Models, and DataEvolver Synthetic Data Engines.">
-  <meta name="keywords" content="Qisong Zhang, 张启松, DataEvolver, TeleAI, BUPT, AIGC, Computer Vision, On-Policy Distillation, World Models, LoRA">
+  <meta name="theme-color" content="#faf9f5">
+  <meta name="description" content="Qisong Zhang (张启松) — Academic Portfolio. CV/AIGC Researcher at BUPT & TeleAI. Focused on On-Policy Distillation (OPD), Panel2Page Narrative Generation, GeoEdit++, and DataEvolver Synthetic Data Engines.">
+  <meta name="keywords" content="Qisong Zhang, 张启松, DataEvolver, Panel2Page, GeoEdit++, Traj-MCPO, TeleAI, BUPT, AIGC, Computer Vision, On-Policy Distillation, World Models, LoRA">
   <meta name="author" content="Qisong Zhang">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://kamisato520.github.io/">
   <meta property="og:title" content="Qisong Zhang (张启松) — Academic Portfolio">
-  <meta property="og:description" content="CV/AIGC Researcher at BUPT & TeleAI. Goal-driven synthetic data engines, on-policy distillation & world generation.">
+  <meta property="og:description" content="CV/AIGC Researcher at BUPT & TeleAI. Goal-driven synthetic data engines, visual narrative generation & geometric editing.">
   <meta property="og:image" content="/assets/images/project_showcase.png">
   <meta name="twitter:card" content="summary_large_image">
   <title>Qisong Zhang (张启松) — Academic Portfolio | CV & AIGC Researcher</title>
@@ -19,8 +19,8 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@300;400;500&family=Instrument+Serif:ital@0;1&family=Manrope:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/assets/css/cosmic.css?v=1">
-  <script src="/assets/js/i18n.js?v=1"></script>
+  <link rel="stylesheet" href="/assets/css/cosmic.css?v=2">
+  <script src="/assets/js/i18n.js?v=2"></script>
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -37,7 +37,8 @@
     "sameAs": [
       "https://github.com/Kamisato520",
       "https://arxiv.org/abs/2605.01789",
-      "https://pris-cv.github.io/DataEvolver/"
+      "https://pris-cv.github.io/DataEvolver/",
+      "https://openreview.net/forum?id=oVLrUiY4wY"
     ]
   }
   </script>
@@ -51,7 +52,6 @@
     <div class="loader-progress"><i data-loader-progress></i></div>
   </div>
   <div class="page-progress" aria-hidden="true"><i data-page-progress></i></div>
-  <div class="noise" aria-hidden="true"></div>
 
   <header class="site-header" data-header>
     <nav class="nav-pill" aria-label="Primary navigation">
@@ -78,7 +78,7 @@
       <div class="hero-world" role="img" aria-label="An interactive spatial intelligence scene with four research modes">
         <canvas data-spatial-world data-scene="hero" data-mode="pointcloud" aria-hidden="true"></canvas>
       </div>
-      <div class="world-hud world-hud-top"><span><b data-world-status>3D Mesh Vision Engine</b><small data-world-interaction>Move pointer · click to query</small></span><em>Interactive</em></div>
+      <div class="world-hud world-hud-top"><span><b data-world-status>3D Mesh Vision Engine</b></span><em>Interactive</em></div>
       <div class="world-mode-switcher" role="group" aria-label="Homepage visualization mode">
         <button class="active" data-world-mode="pointcloud" type="button" aria-pressed="true"><i>01</i><span data-i18n-en="3D Mesh" data-i18n-zh="3D 网格">3D Mesh</span></button>
         <button data-world-mode="aerial" type="button" aria-pressed="false"><i>02</i><span data-i18n-en="Data Loop" data-i18n-zh="数据双循环">Data Loop</span></button>
@@ -86,39 +86,37 @@
         <button data-world-mode="robotics" type="button" aria-pressed="false"><i>04</i><span data-i18n-en="24 Action Grid" data-i18n-zh="24 动作空间">24 Action Grid</span></button>
       </div>
       <div class="world-hud world-hud-bottom">
-        <strong data-world-title>3D Mesh & Reconstruction</strong>
-        <span data-world-detail>SAM3 & Hunyuan3D 2.1 single-image point-cloud mesh rendering</span>
-        <span class="semantic-legend" aria-label="Semantic class colours"><i class="building"></i>Mesh <i class="vegetation"></i>Geometry <i class="road"></i>Action <i class="vehicle"></i>VLM Gate</span>
+        <strong data-world-title>3D Mesh &amp; Reconstruction</strong>
       </div>
       <div class="hero-content shell">
         <div class="hero-copy">
-          <p class="eyebrow reveal" data-i18n-en="Research Portfolio · BUPT & TeleAI · 2026" data-i18n-zh="学术主页 · 北京邮电大学 & TeleAI · 2026">Research Portfolio · BUPT & TeleAI · 2026</p>
-          <h1 id="hero-title" class="hero-name reveal">Qisong <em>Zhang</em><small data-i18n-en="CV/AIGC Researcher · BUPT & TeleAI" data-i18n-zh="CV/AIGC 研究员 · 北京邮电大学 & TeleAI">Qisong Zhang (张启松)</small></h1>
-          <p class="hero-role reveal" data-i18n-en="I research systems that make generative vision &amp; data engines <span class='role-rotator' data-roles='self-evolving|on-policy distilled|controllable|contract-verified'>self-evolving</span>." data-i18n-zh="致力于让生成式视觉与数据引擎实现 <span class='role-rotator' data-roles='自演化闭环|On-Policy 蒸馏|高精度可控|数据合同核查'>自演化闭环</span>。">I research systems that make generative vision &amp; data engines <span class="role-rotator" data-roles="self-evolving|on-policy distilled|controllable|contract-verified">self-evolving</span>.</p>
-          <p class="hero-intro reveal" data-i18n-en="Incoming M.S. student at <strong>BUPT</strong> (jointly trained with TeleAI). Lead developer of <strong>DataEvolver</strong> (KDD 2026 Workshop Oral & BAAI Poster), a goal-driven visual data engine with VLM/CV review and 24 bounded action space." data-i18n-zh="北京邮电大学 - 中国电信 TeleAI 联合培养硕士研究生。<strong>DataEvolver</strong>（KDD 2026 Workshop Oral & BAAI 海报展示）核心研发，专注于基于 VLM/CV 评审与 24 有界动作空间的目标驱动合成数据自演化引擎。">Incoming M.S. student at <strong>BUPT</strong> (jointly trained with TeleAI). Lead developer of <strong>DataEvolver</strong> (KDD 2026 Workshop Oral & BAAI Poster), a goal-driven visual data engine with VLM/CV review and 24 bounded action space.</p>
+          <p class="eyebrow reveal" data-i18n-en="Academic Portfolio · BUPT &amp; TeleAI · 2026" data-i18n-zh="学术主页 · 北京邮电大学 &amp; TeleAI · 2026">Academic Portfolio · BUPT &amp; TeleAI · 2026</p>
+          <h1 id="hero-title" class="hero-name reveal">Qisong <em>Zhang</em><small data-i18n-en="CV / AIGC Researcher · BUPT &amp; TeleAI" data-i18n-zh="CV / AIGC 研究员 · 北京邮电大学 &amp; TeleAI">Qisong Zhang (张启松)</small></h1>
+          <p class="hero-role reveal" data-i18n-en="Building generative vision &amp; data engines that are <span class='role-rotator' data-roles='self-evolving|on-policy distilled|controllable|contract-verified'>self-evolving</span>." data-i18n-zh="致力于让生成式视觉与数据引擎实现 <span class='role-rotator' data-roles='自演化闭环|On-Policy 蒸馏|高精度可控|数据合同核查'>自演化闭环</span>。">Building generative vision &amp; data engines that are <span class="role-rotator" data-roles="self-evolving|on-policy distilled|controllable|contract-verified">self-evolving</span>.</p>
+          <p class="hero-intro reveal" data-i18n-en="Incoming M.S. student at <strong>BUPT</strong> (jointly trained with TeleAI). Core developer of <strong>DataEvolver</strong> (KDD 2026 Workshop Oral &amp; BAAI Poster), co-author of <strong>Panel2Page</strong> (AAAI 2027), <strong>GeoEdit++</strong> (IEEE TMM), and <strong>Traj-MCPO</strong> (ACM MM)." data-i18n-zh="北京邮电大学 - 中国电信 TeleAI 联合培养硕士研究生。<strong>DataEvolver</strong>（KDD 2026 Workshop Oral &amp; BAAI 海报展示）核心研发，在审论文包含 <strong>Panel2Page</strong> (AAAI 2027)、<strong>GeoEdit++</strong> (IEEE TMM 期刊) 与 <strong>Traj-MCPO</strong> (ACM MM)。">Incoming M.S. student at <strong>BUPT</strong> (jointly trained with TeleAI). Core developer of <strong>DataEvolver</strong> (KDD 2026 Workshop Oral &amp; BAAI Poster), co-author of <strong>Panel2Page</strong> (AAAI 2027), <strong>GeoEdit++</strong> (IEEE TMM), and <strong>Traj-MCPO</strong> (ACM MM).</p>
           <div class="hero-actions reveal">
             <a class="button button-primary" href="https://arxiv.org/abs/2605.01789" target="_blank" rel="noreferrer" data-i18n-en="DataEvolver Paper ↗" data-i18n-zh="DataEvolver 论文 ↗">DataEvolver Paper ↗</a>
-            <a class="button button-ghost" href="https://github.com/PRIS-CV/DataEvolver" target="_blank" rel="noreferrer" data-i18n-en="GitHub Repository ↗" data-i18n-zh="开源仓库 ↗">GitHub Repository ↗</a>
+            <a class="button button-ghost" href="https://openreview.net/forum?id=oVLrUiY4wY" target="_blank" rel="noreferrer" data-i18n-en="Panel2Page OpenReview ↗" data-i18n-zh="Panel2Page 在审论文 ↗">Panel2Page OpenReview ↗</a>
             <a class="button button-ghost" href="/projects/dataevolver.html" data-i18n-en="Method Story ↗" data-i18n-zh="深度解读 ↗">Method Story ↗</a>
           </div>
           <div class="hero-socials reveal" aria-label="Research profiles">
             <a href="https://github.com/Kamisato520" target="_blank" rel="noreferrer"><b>GH</b>GitHub</a>
             <a href="https://arxiv.org/abs/2605.01789" target="_blank" rel="noreferrer"><b>arXiv</b>2605.01789</a>
+            <a href="https://openreview.net/forum?id=oVLrUiY4wY" target="_blank" rel="noreferrer"><b>OR</b>Panel2Page</a>
             <a href="https://pris-cv.github.io/DataEvolver/" target="_blank" rel="noreferrer"><b>Site</b>Project Page</a>
-            <a href="https://openreview.net/forum?id=8ppusILCIH" target="_blank" rel="noreferrer"><b>OR</b>OpenReview</a>
           </div>
         </div>
         <div class="availability reveal" aria-label="Availability">
-          <div class="opportunity"><b>NOW</b><p><strong data-i18n-en="Research Collaboration" data-i18n-zh="学术与技术合作">Research Collaboration</strong><br><span data-i18n-en="Open for CV/AIGC, OPD distillation & synthetic data discussions." data-i18n-zh="欢迎交流 CV/AIGC、On-Policy 蒸馏与合成数据算法。">Open for CV/AIGC, OPD distillation & synthetic data discussions.</span></p></div>
-          <div class="opportunity"><b>NEXT</b><p><strong data-i18n-en="BUPT-TeleAI M.S. Program" data-i18n-zh="BUPT-TeleAI 卓越计划">BUPT-TeleAI M.S. Program</strong><br><span data-i18n-en="Incoming M.S. student (2026.09-2029.07) in AIGC & visual models." data-i18n-zh="2026.09 入学，联合攻关生成式视觉与数据引擎。">Incoming M.S. student (2026.09-2029.07) in AIGC & visual models.</span></p></div>
+          <div class="opportunity"><b>NOW</b><p><strong data-i18n-en="Research Collaboration" data-i18n-zh="学术与技术合作">Research Collaboration</strong><br><span data-i18n-en="Open for CV/AIGC, OPD distillation &amp; synthetic data discussions." data-i18n-zh="欢迎交流 CV/AIGC、On-Policy 蒸馏与合成数据算法。">Open for CV/AIGC, OPD distillation &amp; synthetic data discussions.</span></p></div>
+          <div class="opportunity"><b>NEXT</b><p><strong data-i18n-en="BUPT-TeleAI M.S. Program" data-i18n-zh="BUPT-TeleAI 卓越计划">BUPT-TeleAI M.S. Program</strong><br><span data-i18n-en="Incoming M.S. student (2026.09-2029.07) in AIGC &amp; visual models." data-i18n-zh="2026.09 入学，联合攻关生成式视觉与数据引擎。">Incoming M.S. student (2026.09-2029.07) in AIGC &amp; visual models.</span></p></div>
         </div>
       </div>
       <a class="scroll-cue" href="#research"><span data-i18n-en="Scroll to research" data-i18n-zh="向下探索研究领域">Scroll to research</span><i></i></a>
     </section>
 
     <div class="home-ticker" aria-label="Research topics"><div class="home-ticker-track">
-      <span>Synthetic Data Engine</span><i>✦</i><span>On-Policy Distillation</span><i>✦</i><span>24 Bounded Actions</span><i>✦</i><span>Traj-MCPO</span><i>✦</i><span>Qwen-Image-Edit LoRA</span><i>✦</i>
-      <span aria-hidden="true">Synthetic Data Engine</span><i aria-hidden="true">✦</i><span aria-hidden="true">On-Policy Distillation</span><i aria-hidden="true">✦</i><span aria-hidden="true">24 Bounded Actions</span><i aria-hidden="true">✦</i><span aria-hidden="true">Traj-MCPO</span><i aria-hidden="true">✦</i><span aria-hidden="true">Qwen-Image-Edit LoRA</span><i aria-hidden="true">✦</i>
+      <span>Panel2Page</span><i>✦</i><span>DataEvolver</span><i>✦</i><span>GeoEdit++</span><i>✦</i><span>On-Policy Distillation</span><i>✦</i><span>Traj-MCPO</span><i>✦</i><span>Qwen-Image-Edit LoRA</span><i>✦</i>
+      <span aria-hidden="true">Panel2Page</span><i aria-hidden="true">✦</i><span aria-hidden="true">DataEvolver</span><i aria-hidden="true">✦</i><span aria-hidden="true">GeoEdit++</span><i aria-hidden="true">✦</i><span aria-hidden="true">On-Policy Distillation</span><i aria-hidden="true">✦</i><span aria-hidden="true">Traj-MCPO</span><i aria-hidden="true">✦</i><span aria-hidden="true">Qwen-Image-Edit LoRA</span><i aria-hidden="true">✦</i>
     </div></div>
 
     <section class="section research-overview" id="research" aria-labelledby="research-title">
@@ -129,14 +127,13 @@
             <h2 id="research-title" data-i18n-en="Goal-driven intelligence,<br><em>recorded loop systems.</em>" data-i18n-zh="目标驱动智能，<br><em>有记录的闭环系统。</em>">Goal-driven intelligence,<br><em>recorded loop systems.</em></h2>
           </div>
           <div>
-            <p data-i18n-en="Bridging generative vision models, on-policy trajectory alignment, and controllable synthetic data engines." data-i18n-zh="贯通生成式视觉大模型、On-Policy 策略轨迹对齐与可控合成数据引擎。">Bridging generative vision models, on-policy trajectory alignment, and controllable synthetic data engines.</p>
+            <p data-i18n-en="Bridging generative vision models, visual narrative generation, geometric editing, and synthetic data engines." data-i18n-zh="贯通生成式视觉大模型、多格视觉叙事生成、几何图像编辑与合成数据自演化引擎。">Bridging generative vision models, visual narrative generation, geometric editing, and synthetic data engines.</p>
             <a class="section-action section-action-dark" href="/research/" data-i18n-en="Explore Research Atlas <span>↗</span>" data-i18n-zh="查看完整研究地图 <span>↗</span>">Explore Research Atlas <span>↗</span></a>
           </div>
         </header>
         <div class="research-grid">
           <a class="research-card reveal" data-tilt href="/research/#opd-distillation">
             <span class="card-number">01</span>
-            <img class="research-visual" src="/assets/images/directions/spatial-intelligence.svg" alt="On-Policy Distillation" loading="lazy">
             <div class="research-copy">
               <span class="research-tag" data-i18n-en="Policy Alignment" data-i18n-zh="策略对齐">Policy Alignment</span>
               <h3 data-i18n-en="On-Policy Distillation (OPD)" data-i18n-zh="On-Policy 蒸馏 (OPD)">On-Policy Distillation (OPD)</h3>
@@ -145,25 +142,22 @@
           </a>
           <a class="research-card reveal" data-tilt href="/research/#world-generation">
             <span class="card-number">02</span>
-            <img class="research-visual" src="/assets/images/directions/spherical-perception.svg" alt="World Generation Models" loading="lazy">
             <div class="research-copy">
-              <span class="research-tag" data-i18n-en="Generative Dynamics" data-i18n-zh="生成动态">Generative Dynamics</span>
-              <h3 data-i18n-en="World Generation Models" data-i18n-zh="可控视觉世界模型">World Generation Models</h3>
-              <p data-i18n-en="Building image and video world models with 3D spatial-temporal consistency and environment rendering." data-i18n-zh="构建具备 3D 时空一致性与可控真实感的图像与视频世界生成模型。">Building image and video world models with 3D spatial-temporal consistency and environment rendering.</p>
+              <span class="research-tag" data-i18n-en="AAAI 2027 Submission" data-i18n-zh="AAAI 2027 在审成果">AAAI 2027 Submission</span>
+              <h3 data-i18n-en="Visual Narrative Generation (Panel2Page)" data-i18n-zh="结构化视觉叙事生成 (Panel2Page)">Visual Narrative Generation (Panel2Page)</h3>
+              <p data-i18n-en="Two-stage framework connecting Page-Level SFT and Omni-Panel Alignment (OPA) for structured comic page generation." data-i18n-zh="提出 Panel2Page 两阶段框架解耦全局布局与层次化多格语义对齐（OPA），实现高质量漫画单页生成。">Two-stage framework connecting Page-Level SFT and Omni-Panel Alignment (OPA) for structured comic page generation.</p>
             </div>
           </a>
           <a class="research-card reveal" data-tilt href="/research/#synthetic-data-engine">
             <span class="card-number">03</span>
-            <img class="research-visual" src="/assets/images/directions/robust-learning.svg" alt="Synthetic Data Engine" loading="lazy">
             <div class="research-copy">
-              <span class="research-tag" data-i18n-en="DataEvolver Lead Work" data-i18n-zh="DataEvolver 代表作">DataEvolver Lead Work</span>
-              <h3 data-i18n-en="Synthetic Data Engines" data-i18n-zh="合成数据自演化引擎">Synthetic Data Engines</h3>
-              <p data-i18n-en="Replacing manual Blender tuning with VLM/CV review gates, 24 bounded action space, and downstream feedback loops." data-i18n-zh="以 VLM/CV 评审门控与 24 有界动作空间替代人工微调，闭环提升下游客观指标 (+1.03 dB PSNR)。">Replacing manual Blender tuning with VLM/CV review gates, 24 bounded action space, and downstream feedback loops.</p>
+              <span class="research-tag" data-i18n-en="DataEvolver &amp; GeoEdit++" data-i18n-zh="DataEvolver 与 GeoEdit++">DataEvolver &amp; GeoEdit++</span>
+              <h3 data-i18n-en="Synthetic Data &amp; Geometric Editing" data-i18n-zh="合成数据与几何图像编辑">Synthetic Data &amp; Geometric Editing</h3>
+              <p data-i18n-en="Replacing manual Blender tuning with VLM/CV review gates, 24 bounded action space, and residual rotation references." data-i18n-zh="以 VLM/CV 评审门控、24 有界动作空间与残差条件旋转参考（GeoEdit++）实现高保真几何图像编辑。">Replacing manual Blender tuning with VLM/CV review gates, 24 bounded action space, and residual rotation references.</p>
             </div>
           </a>
           <a class="research-card reveal" data-tilt href="/research/#multimodal-agents">
             <span class="card-number">04</span>
-            <img class="research-visual" src="/assets/images/directions/multimodal-learning.svg" alt="Multimodal UI Agents" loading="lazy">
             <div class="research-copy">
               <span class="research-tag" data-i18n-en="Autonomous Agent" data-i18n-zh="自主智能体">Autonomous Agent</span>
               <h3 data-i18n-en="Multimodal UI &amp; Action Agents" data-i18n-zh="多模态 UI 与长序列 Agent">Multimodal UI &amp; Action Agents</h3>
@@ -182,17 +176,14 @@
             <h2 id="publications-title" data-i18n-en="Featured <em>publications.</em>" data-i18n-zh="精选 <em>论文与出刊。</em>">Featured <em>publications.</em></h2>
           </div>
           <div>
-            <p data-i18n-en="Rigorous quantitative evidence and peer-reviewed presentations." data-i18n-zh="经严谨客观验证的量化成果与学术会议报告。">Rigorous quantitative evidence and peer-reviewed presentations.</p>
+            <p data-i18n-en="Rigorous quantitative evidence and peer-reviewed presentations." data-i18n-zh="经严谨客观验证的量化成果与学术会议/期刊在审成果。">Rigorous quantitative evidence and peer-reviewed presentations.</p>
             <a class="section-action" href="/publications/" data-i18n-en="View All Publications <span>↗</span>" data-i18n-zh="查看全部论文 <span>↗</span>">View All Publications <span>↗</span></a>
           </div>
         </header>
 
         <div class="featured-publications">
+          <!-- DataEvolver -->
           <article class="feature-paper feature-paper-wide reveal" data-publication-id="dataevolver">
-            <figure class="paper-visual">
-              <img class="paper-ambient" src="/assets/images/project_showcase.png" alt="" aria-hidden="true" loading="lazy">
-              <img class="paper-artwork" src="/assets/images/project_showcase.png" alt="DataEvolver system showcase" loading="lazy">
-            </figure>
             <div class="paper-meta">
               <span data-i18n-en="AIDataSci 2026, KDD 2026 Workshop · First Author (Equal)" data-i18n-zh="KDD 2026 Workshop (AIDataSci) · 第一作者（共同一作）">AIDataSci 2026, KDD 2026 Workshop · First Author (Equal)</span>
               <time>2026</time>
@@ -210,21 +201,50 @@
             </div>
           </article>
 
-          <article class="feature-paper feature-paper-wide reveal" data-publication-id="traj-mcpo">
-            <figure class="paper-visual">
-              <img class="paper-ambient" src="/assets/images/directions/dense-prediction.svg" alt="" aria-hidden="true" loading="lazy">
-              <img class="paper-artwork" src="/assets/images/directions/dense-prediction.svg" alt="Traj-MCPO policy alignment" loading="lazy">
-            </figure>
+          <!-- Panel2Page -->
+          <article class="feature-paper feature-paper-wide reveal" data-publication-id="panel2page">
+            <div class="paper-meta">
+              <span data-i18n-en="AAAI 2027 Submission · Second Author" data-i18n-zh="AAAI 2027 在审提交 · 第二作者">AAAI 2027 Submission · Second Author</span>
+              <time>2026</time>
+            </div>
+            <h3><a href="https://openreview.net/forum?id=oVLrUiY4wY" target="_blank" rel="noreferrer" data-i18n-en="Panel2Page: Structured Visual Narrative Generation with Omni-Panel Alignment" data-i18n-zh="Panel2Page：基于多格全视角对齐的结构化视觉叙事生成">Panel2Page: Structured Visual Narrative Generation with Omni-Panel Alignment</a></h3>
+            <div class="paper-footer">
+              <p class="paper-authors">Shuo Zhang, <strong>Qisong Zhang</strong>, LanXiang Zhou, Huayu Zhang, Xianghao Zang, Zhixiang He, Kongming Liang, Zhanyu Ma</p>
+              <div class="paper-links">
+                <a href="https://openreview.net/forum?id=oVLrUiY4wY" target="_blank" rel="noreferrer">OpenReview ↗</a>
+                <span class="status-chip" data-i18n-en="Under Review, AAAI 2027" data-i18n-zh="AAAI 2027 在审">Under Review, AAAI 2027</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- GeoEdit++ -->
+          <article class="feature-paper reveal" data-publication-id="geoedit-plus">
+            <div class="paper-meta">
+              <span data-i18n-en="IEEE Transactions on Multimedia (TMM) · Co-Author" data-i18n-zh="IEEE TMM 期刊在审 · 共同作者">IEEE Transactions on Multimedia (TMM) · Co-Author</span>
+              <time>2026</time>
+            </div>
+            <h3><a href="/publications/" data-i18n-en="GeoEdit++: Learning Residual-Conditioned Rotation References for Geometric Image Editing" data-i18n-zh="GeoEdit++：用于几何图像编辑的残差条件旋转参考学习">GeoEdit++: Learning Residual-Conditioned Rotation References for Geometric Image Editing</a></h3>
+            <div class="paper-footer">
+              <p class="paper-authors">Co-author, <strong>Qisong Zhang</strong>, Co-authors</p>
+              <div class="paper-links">
+                <a href="/publications/">Details ↗</a>
+                <span class="status-chip" data-i18n-en="Under Review, IEEE TMM" data-i18n-zh="IEEE TMM 期刊在审">Under Review, IEEE TMM</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Traj-MCPO -->
+          <article class="feature-paper reveal" data-publication-id="traj-mcpo">
             <div class="paper-meta">
               <span data-i18n-en="ACM MM 2026 · Second Author" data-i18n-zh="ACM MM 2026 在审 · 第二作者">ACM MM 2026 · Second Author</span>
               <time>2026</time>
             </div>
             <h3><a href="/publications/" data-i18n-en="Traj-MCPO: Trajectory-wise Marginal Consistent Policy Optimization" data-i18n-zh="Traj-MCPO：轨迹级边际一致性策略优化">Traj-MCPO: Trajectory-wise Marginal Consistent Policy Optimization</a></h3>
             <div class="paper-footer">
-              <p class="paper-authors">Shuo Zhang, <strong>Qisong Zhang</strong>, Huayu Zhang, LanXiang Zhou, Xianghao Zang, Zhongjiang He, Zhixiang He, Chi Zhang, Tianwei Cao, Kongming Liang, Zhanyu Ma</p>
+              <p class="paper-authors">Shuo Zhang, <strong>Qisong Zhang</strong>, Huayu Zhang, LanXiang Zhou, Xianghao Zang, Zhixiang He, Zhixiang He, Chi Zhang, Tianwei Cao, Kongming Liang, Zhanyu Ma</p>
               <div class="paper-links">
                 <a href="/publications/">Details ↗</a>
-                <span class="status-chip" data-i18n-en="Under Review, ACM MM 2026" data-i18n-zh="ACM MM 2026 在审">Under Review, ACM MM 2026</span>
+                <span class="status-chip" data-i18n-en="Under Review, ACM MM" data-i18n-zh="ACM MM 2026 在审">Under Review, ACM MM</span>
               </div>
             </div>
           </article>
@@ -300,7 +320,7 @@
         <header class="sticky-heading reveal">
           <p class="eyebrow"><span></span><span data-i18n-en="Background &amp; Timeline" data-i18n-zh="个人履历与时间轴">Background &amp; Timeline</span></p>
           <h2 id="exp-title" data-i18n-en="Education &amp;<br><em>internships.</em>" data-i18n-zh="教育背景与<br><em>研究实习。</em>">Education &amp;<br><em>internships.</em></h2>
-          <p data-i18n-en="Academic training at BUPT & R&D experience at TeleAI." data-i18n-zh="北京邮电大学学术培养与中国电信 TeleAI 研究研发实习经历。">Academic training at BUPT & R&D experience at TeleAI.</p>
+          <p data-i18n-en="Academic training at BUPT &amp; R&amp;D experience at TeleAI." data-i18n-zh="北京邮电大学学术培养与中国电信 TeleAI 研究研发实习经历。">Academic training at BUPT &amp; R&amp;D experience at TeleAI.</p>
         </header>
         <div class="timeline">
           <article class="timeline-item reveal">
@@ -362,15 +382,13 @@
           <article class="service-card reveal">
             <p class="card-kicker" data-i18n-en="Core Skill 03" data-i18n-zh="核心技能 03">Core Skill 03</p>
             <h3 data-i18n-en="LoRA &amp; Post-Training" data-i18n-zh="LoRA 与 Post-Training">LoRA &amp; Post-Training</h3>
-            <p data-i18n-en="Preset LoRA, Additive Rehearsal, OPD distillation, Traj-MCPO, SFT + RL (GRPO/PPO/DPO)." data-i18n-zh="擅长 Preset LoRA 课程学习、Additive Rehearsal、On-Policy 蒸馏 (OPD)、Traj-MCPO 及 GRPO / PPO 策略优化。">Preset LoRA, Additive Rehearsal, OPD distillation, Traj-MCPO, SFT + RL (GRPO/PPO/DPO).</p>
+            <p data-i18n-en="Preset LoRA, Additive Rehearsal, OPD distillation, Traj-MCPO, Panel2Page, GeoEdit++, GRPO/PPO/DPO." data-i18n-zh="擅长 Preset LoRA 课程学习、Additive Rehearsal、On-Policy 蒸馏 (OPD)、Traj-MCPO、Panel2Page、GeoEdit++ 及 GRPO/PPO 策略优化。">Preset LoRA, Additive Rehearsal, OPD distillation, Traj-MCPO, Panel2Page, GeoEdit++, GRPO/PPO/DPO.</p>
           </article>
         </div>
       </div>
     </section>
 
     <section class="contact-section" id="contact" aria-labelledby="contact-title">
-      <div class="contact-glow" aria-hidden="true"></div>
-      <div class="marquee" aria-hidden="true"><div>DATAEVOLVER · ON-POLICY DISTILLATION · WORLD MODELS · TELEAI &amp; BUPT · DATAEVOLVER · </div></div>
       <div class="shell contact-inner reveal">
         <p class="eyebrow" data-i18n-en="Open to Collaboration" data-i18n-zh="欢迎学术与技术交流">Open to Collaboration</p>
         <h2 id="contact-title" data-i18n-en="Let's connect &amp;<br><em>collaborate.</em>" data-i18n-zh="探索生成式视觉<br><em>与数据闭环。</em>">Let's connect &amp;<br><em>collaborate.</em></h2>
@@ -388,8 +406,10 @@
           <span class="template-origin-arrow" aria-hidden="true">↗</span>
         </a>
         <div class="footer-links">
+
           <a href="https://github.com/Kamisato520" target="_blank" rel="noreferrer">GitHub ↗</a>
           <a href="https://arxiv.org/abs/2605.01789" target="_blank" rel="noreferrer">arXiv ↗</a>
+          <a href="https://openreview.net/forum?id=oVLrUiY4wY" target="_blank" rel="noreferrer">Panel2Page ↗</a>
           <a href="https://pris-cv.github.io/DataEvolver/" target="_blank" rel="noreferrer">DataEvolver ↗</a>
         </div>
         <div class="footer-meta">
@@ -400,7 +420,7 @@
     </section>
   </main>
 
-  <script src="/assets/js/cosmic.js?v=1" defer></script>
-  <script src="/assets/js/spatial-world.js?v=1" defer></script>
+  <script src="/assets/js/cosmic.js?v=2" defer></script>
+  <script src="/assets/js/spatial-world.js?v=2" defer></script>
 </body>
 </html>
