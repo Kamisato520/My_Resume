@@ -73,11 +73,12 @@
         water: ['WATER', 'surface class']
       };
       this.modeCopy = {
-        pointcloud: ['Semantic probe', 'Move to reveal local classes · click to expand the neighbourhood', 'Urban point cloud', 'Move pointer · click to query'],
-        aerial: ['Multispectral footprint', 'Move the observation window · click to capture a local sample', 'Remote sensing', 'Move footprint · click to capture'],
-        panoramic: ['Spherical gaze', 'Steer a latitude–longitude view across the 360° field', 'Panoramic vision', 'Move gaze · click to confirm'],
-        robotics: ['Navigation planner', 'Preview a road target · click to send the ground agent', 'Robotic perception', 'Move target · click to set goal']
+        pointcloud: ['3D Mesh & Reconstruction', 'SAM3 & Hunyuan3D 2.1 single-image point-cloud mesh rendering', '3D Vision Engine', 'Move pointer · click to query'],
+        aerial: ['Data-Evolution Loop', 'Inner VLM/CV quality gate & outer downstream evaluation feedback loop', 'DataEvolver Engine', 'Move footprint · click to sample'],
+        panoramic: ['Diffusion & Flow Trajectory', 'Rectified Flow trajectory alignment & Traj-MCPO policy optimization', 'Generative Policy', 'Move gaze · click to align'],
+        robotics: ['24 Bounded Action Space', 'Controllable spatial camera, lighting, mask & geometry parameter grid', 'Action Space Grid', 'Move target · click to simulate']
       };
+
 
       this.generateWorld();
       this.bind();
@@ -333,7 +334,7 @@
         button.setAttribute('aria-pressed', String(active));
       });
       const role = document.querySelector('[data-roles]');
-      const roleCopy = { pointcloud: '3D environments', aerial: 'remote sensing', panoramic: 'panoramic worlds', robotics: 'robotic perception' };
+      const roleCopy = { pointcloud: '3D Mesh Vision', aerial: 'DataEvolver Loops', panoramic: 'Diffusion Policy', robotics: '24 Bounded Actions' };
       if (role && roleCopy[mode]) {
         role.dataset.modeLocked = mode;
         role.textContent = roleCopy[mode];

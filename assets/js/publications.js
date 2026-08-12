@@ -25,6 +25,7 @@
   };
 
   const render = () => {
+    const lang = window.i18n ? window.i18n.getLang() : 'en';
     const query = search.value.trim().toLowerCase();
     const visible = publications.filter((publication) => {
       const filterMatch = activeFilter === 'all'
@@ -32,6 +33,8 @@
         || publication.type.toLowerCase() === activeFilter;
       const haystack = [
         publication.title,
+        publication.summary_zh,
+        publication.summary_en,
         publication.venue,
         publication.venueShort,
         publication.year,
@@ -47,24 +50,30 @@
     results.innerHTML = visible.map((publication) => {
       const hasImage = Boolean(publication.image && publication.featuredRank);
       const first = firstLink(publication);
+      const summary = window.i18n ? window.i18n.t(publication, 'summary') : publication.summary_en || publication.summary;
+      const status = window.i18n ? window.i18n.t(publication, 'status') : publication.status_en || publication.status;
+      const venueShort = window.i18n ? window.i18n.t(publication, 'venueShort') : publication.venueShort;
       const links = Object.entries(publication.links).map(([label, href]) => `<a href="${escapeHtml(href)}"${href.startsWith('http') ? ' target="_blank" rel="noreferrer"' : ''}>${escapeHtml(label)}</a>`).join('');
-      const venue = `<div class="publication-venue"><time>${publication.year}</time><span>${escapeHtml(publication.venueShort)}</span></div>`;
+      const venue = `<div class="publication-venue"><time>${publication.year}</time><span>${escapeHtml(venueShort)}</span></div>`;
       const firstColumn = hasImage
         ? `<div class="publication-media-column"><a class="publication-thumb" href="${escapeHtml(first)}" aria-label="Open ${escapeHtml(publication.title)}"><img src="${escapeHtml(publication.image)}" alt="${escapeHtml(publication.imageAlt || '')}" loading="lazy"></a>${venue}</div>`
         : venue;
       return `<article class="publication-entry${hasImage ? ' has-image' : ''}" data-publication-id="${escapeHtml(publication.id)}">
         ${firstColumn}
         <div class="publication-body">
-          ${publication.status ? `<span class="publication-status">${escapeHtml(publication.status)}</span>` : ''}
+          ${status ? `<span class="publication-status">${escapeHtml(status)}</span>` : ''}
           <h2><a href="${escapeHtml(first)}"${first.startsWith('http') ? ' target="_blank" rel="noreferrer"' : ''}>${escapeHtml(publication.title)}</a></h2>
           <p class="publication-authors">${authorList(publication.authors)}</p>
-          <p class="publication-summary">${escapeHtml(publication.summary || '')}</p>
+          <p class="publication-summary">${escapeHtml(summary || '')}</p>
           <div class="publication-tags">${(publication.keywords || []).map((tag) => `<span>${escapeHtml(tag)}</span>`).join('')}</div>
         </div>
         <div class="publication-actions">${links}<button class="bibtex-button" type="button" data-bibtex="${escapeHtml(publication.id)}">BibTeX</button></div>
       </article>`;
     }).join('');
   };
+
+  if (window.i18n) window.i18n.onLangChange(render);
+
 
   const copyBibtex = async (publication, button) => {
     try {

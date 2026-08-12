@@ -4,40 +4,49 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#06080c">
-  <meta name="description" content="An interactive academic portfolio for a researcher working across AI, scientific discovery and spatial intelligence.">
-  <meta name="keywords" content="academic portfolio, researcher website, scientific AI, computer vision, interactive research website">
-  <meta name="author" content="Your Name">
+  <meta name="description" content="Qisong Zhang (张启松) — CV/AIGC Researcher at BUPT & TeleAI. Focused on On-Policy Distillation (OPD), World Generation Models, and DataEvolver Synthetic Data Engines.">
+  <meta name="keywords" content="Qisong Zhang, 张启松, DataEvolver, TeleAI, BUPT, AIGC, Computer Vision, On-Policy Distillation, World Models, LoRA">
+  <meta name="author" content="Qisong Zhang">
   <meta property="og:type" content="website">
-  <meta property="og:url" content="https://yourusername.github.io/">
-  <meta property="og:title" content="Your Name — Research Portfolio">
-  <meta property="og:description" content="Research at the intersection of perception, learning and scientific discovery.">
-  <meta property="og:image" content="https://yourusername.github.io/assets/images/social-preview.svg">
+  <meta property="og:url" content="https://kamisato520.github.io/">
+  <meta property="og:title" content="Qisong Zhang (张启松) — Academic Portfolio">
+  <meta property="og:description" content="CV/AIGC Researcher at BUPT & TeleAI. Goal-driven synthetic data engines, on-policy distillation & world generation.">
+  <meta property="og:image" content="/assets/images/project_showcase.png">
   <meta name="twitter:card" content="summary_large_image">
-  <title>Your Name — Research Portfolio</title>
-  <link rel="canonical" href="https://yourusername.github.io/">
+  <title>Qisong Zhang (张启松) — Academic Portfolio | CV & AIGC Researcher</title>
+  <link rel="canonical" href="https://kamisato520.github.io/">
   <link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@300;400;500&family=Instrument+Serif:ital@0;1&family=Manrope:wght@300;400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/assets/css/cosmic.css?v=1">
+  <script src="/assets/js/i18n.js?v=1"></script>
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "Person",
-    "name": "Your Name",
-    "url": "https://yourusername.github.io/",
-    "jobTitle": "Researcher",
-    "affiliation": {"@type": "CollegeOrUniversity", "name": "Your University"},
-    "email": "mailto:hello@example.com",
-    "sameAs": ["https://github.com/yourusername"]
+    "name": "Qisong Zhang",
+    "alternateName": "张启松",
+    "url": "https://kamisato520.github.io/",
+    "jobTitle": "CV/AIGC Researcher",
+    "affiliation": [
+      {"@type": "CollegeOrUniversity", "name": "Beijing University of Posts and Telecommunications (BUPT)"},
+      {"@type": "Organization", "name": "Institute of Artificial Intelligence (TeleAI), China Telecom"}
+    ],
+    "email": "mailto:2362589239@bupt.edu.cn",
+    "sameAs": [
+      "https://github.com/Kamisato520",
+      "https://arxiv.org/abs/2605.01789",
+      "https://pris-cv.github.io/DataEvolver/"
+    ]
   }
   </script>
 </head>
 <body>
-  <a class="skip-link" href="#main">Skip to content</a>
+  <a class="skip-link" href="#main" data-i18n-en="Skip to content" data-i18n-zh="跳转至主要内容">Skip to content</a>
   <div class="loader" data-loader aria-hidden="true">
-    <div class="loader-top"><span>Your Name</span><span>Research Atlas</span></div>
-    <div class="loader-center"><p data-loader-word>Perceive</p><span>AI · SCIENCE · DISCOVERY</span></div>
+    <div class="loader-top"><span>Qisong Zhang</span><span>Academic Portfolio</span></div>
+    <div class="loader-center"><p data-loader-word>DataEvolver</p><span>CV · AIGC · DATA ENGINE</span></div>
     <div class="loader-count" data-loader-count>000</div>
     <div class="loader-progress"><i data-loader-progress></i></div>
   </div>
@@ -46,19 +55,20 @@
 
   <header class="site-header" data-header>
     <nav class="nav-pill" aria-label="Primary navigation">
-      <a class="monogram" href="#home" aria-label="Your Name — home"><span>YN</span></a>
+      <a class="monogram" href="#home" aria-label="Qisong Zhang — home"><span>QZ</span></a>
       <span class="nav-divider" aria-hidden="true"></span>
       <div class="nav-links" data-nav-links>
-        <a class="active" href="#home">Home</a>
-        <a href="/research/">Research Atlas</a>
-        <a href="/publications/">Publications</a>
-        <a href="/projects/">Projects</a>
-        <a href="/explorer/">Explorer</a>
-        <a href="#service">Service</a>
+        <a class="active" href="#home" data-i18n-en="Home" data-i18n-zh="首页">Home</a>
+        <a href="/research/" data-i18n-en="Research Atlas" data-i18n-zh="研究地图">Research Atlas</a>
+        <a href="/publications/" data-i18n-en="Publications" data-i18n-zh="发表论文">Publications</a>
+        <a href="/projects/" data-i18n-en="Projects" data-i18n-zh="项目大厅">Projects</a>
+        <a href="/explorer/" data-i18n-en="Explorer" data-i18n-zh="3D 探针">Explorer</a>
+        <a href="#experience" data-i18n-en="Experience" data-i18n-zh="经历与技能">Experience</a>
       </div>
       <span class="nav-divider nav-divider-end" aria-hidden="true"></span>
+      <div class="lang-switch-container"></div>
       <button class="command-trigger" data-command-trigger type="button" aria-label="Open site search"><span>Search</span><kbd>⌘K</kbd></button>
-      <a class="nav-contact" href="mailto:hello@example.com">Say hello ↗</a>
+      <a class="nav-contact" href="mailto:2362589239@bupt.edu.cn" data-i18n-en="Email Me ↗" data-i18n-zh="联系我 ↗">Email Me ↗</a>
       <button class="nav-toggle" type="button" aria-label="Open navigation" aria-expanded="false" data-nav-toggle><span></span><span></span></button>
     </nav>
   </header>
@@ -68,103 +78,325 @@
       <div class="hero-world" role="img" aria-label="An interactive spatial intelligence scene with four research modes">
         <canvas data-spatial-world data-scene="hero" data-mode="pointcloud" aria-hidden="true"></canvas>
       </div>
-      <div class="world-hud world-hud-top"><span><b data-world-status>Urban point cloud</b><small data-world-interaction>Move pointer · click to query</small></span><em>Interactive</em></div>
+      <div class="world-hud world-hud-top"><span><b data-world-status>3D Mesh Vision Engine</b><small data-world-interaction>Move pointer · click to query</small></span><em>Interactive</em></div>
       <div class="world-mode-switcher" role="group" aria-label="Homepage visualization mode">
-        <button class="active" data-world-mode="pointcloud" type="button" aria-pressed="true"><i>01</i><span>Point cloud</span></button>
-        <button data-world-mode="aerial" type="button" aria-pressed="false"><i>02</i><span>Earth observation</span></button>
-        <button data-world-mode="panoramic" type="button" aria-pressed="false"><i>03</i><span>360° vision</span></button>
-        <button data-world-mode="robotics" type="button" aria-pressed="false"><i>04</i><span>Embodied AI</span></button>
+        <button class="active" data-world-mode="pointcloud" type="button" aria-pressed="true"><i>01</i><span data-i18n-en="3D Mesh" data-i18n-zh="3D 网格">3D Mesh</span></button>
+        <button data-world-mode="aerial" type="button" aria-pressed="false"><i>02</i><span data-i18n-en="Data Loop" data-i18n-zh="数据双循环">Data Loop</span></button>
+        <button data-world-mode="panoramic" type="button" aria-pressed="false"><i>03</i><span data-i18n-en="Flow Trajectory" data-i18n-zh="扩散轨迹流">Flow Trajectory</span></button>
+        <button data-world-mode="robotics" type="button" aria-pressed="false"><i>04</i><span data-i18n-en="24 Action Grid" data-i18n-zh="24 动作空间">24 Action Grid</span></button>
       </div>
       <div class="world-hud world-hud-bottom">
-        <strong data-world-title>Semantic probe</strong>
-        <span data-world-detail>Move to reveal local classes · click to expand the neighbourhood</span>
-        <span class="semantic-legend" aria-label="Semantic class colours"><i class="building"></i>Structure <i class="vegetation"></i>Nature <i class="road"></i>Surface <i class="vehicle"></i>Agent</span>
+        <strong data-world-title>3D Mesh & Reconstruction</strong>
+        <span data-world-detail>SAM3 & Hunyuan3D 2.1 single-image point-cloud mesh rendering</span>
+        <span class="semantic-legend" aria-label="Semantic class colours"><i class="building"></i>Mesh <i class="vegetation"></i>Geometry <i class="road"></i>Action <i class="vehicle"></i>VLM Gate</span>
       </div>
       <div class="hero-content shell">
         <div class="hero-copy">
-          <p class="eyebrow reveal">Research portfolio · Your City · 2026</p>
-          <h1 id="hero-title" class="hero-name reveal">Your <em>Name</em><small>Researcher · Scientist · Builder</small></h1>
-          <p class="hero-role reveal">I build systems that help machines understand <span class="role-rotator" data-roles="complex worlds|scientific structure|multimodal evidence|uncertain environments">complex worlds</span>.</p>
-          <p class="hero-intro reveal">I am a researcher at <strong>Your University</strong>, working at the intersection of artificial intelligence, perception and scientific discovery. Replace this paragraph with a concise account of your research question, training and collaborators.</p>
+          <p class="eyebrow reveal" data-i18n-en="Research Portfolio · BUPT & TeleAI · 2026" data-i18n-zh="学术主页 · 北京邮电大学 & TeleAI · 2026">Research Portfolio · BUPT & TeleAI · 2026</p>
+          <h1 id="hero-title" class="hero-name reveal">Qisong <em>Zhang</em><small data-i18n-en="CV/AIGC Researcher · BUPT & TeleAI" data-i18n-zh="CV/AIGC 研究员 · 北京邮电大学 & TeleAI">Qisong Zhang (张启松)</small></h1>
+          <p class="hero-role reveal" data-i18n-en="I research systems that make generative vision &amp; data engines <span class='role-rotator' data-roles='self-evolving|on-policy distilled|controllable|contract-verified'>self-evolving</span>." data-i18n-zh="致力于让生成式视觉与数据引擎实现 <span class='role-rotator' data-roles='自演化闭环|On-Policy 蒸馏|高精度可控|数据合同核查'>自演化闭环</span>。">I research systems that make generative vision &amp; data engines <span class="role-rotator" data-roles="self-evolving|on-policy distilled|controllable|contract-verified">self-evolving</span>.</p>
+          <p class="hero-intro reveal" data-i18n-en="Incoming M.S. student at <strong>BUPT</strong> (jointly trained with TeleAI). Lead developer of <strong>DataEvolver</strong> (KDD 2026 Workshop Oral & BAAI Poster), a goal-driven visual data engine with VLM/CV review and 24 bounded action space." data-i18n-zh="北京邮电大学 - 中国电信 TeleAI 联合培养硕士研究生。<strong>DataEvolver</strong>（KDD 2026 Workshop Oral & BAAI 海报展示）核心研发，专注于基于 VLM/CV 评审与 24 有界动作空间的目标驱动合成数据自演化引擎。">Incoming M.S. student at <strong>BUPT</strong> (jointly trained with TeleAI). Lead developer of <strong>DataEvolver</strong> (KDD 2026 Workshop Oral & BAAI Poster), a goal-driven visual data engine with VLM/CV review and 24 bounded action space.</p>
           <div class="hero-actions reveal">
-            <a class="button button-primary" href="/research/">Explore the atlas <span aria-hidden="true">↗</span></a>
-            <a class="button button-ghost" href="/publications/">Publications <span aria-hidden="true">↗</span></a>
-            <a class="button button-ghost" href="#contact">Start a conversation <span aria-hidden="true">↗</span></a>
+            <a class="button button-primary" href="https://arxiv.org/abs/2605.01789" target="_blank" rel="noreferrer" data-i18n-en="DataEvolver Paper ↗" data-i18n-zh="DataEvolver 论文 ↗">DataEvolver Paper ↗</a>
+            <a class="button button-ghost" href="https://github.com/PRIS-CV/DataEvolver" target="_blank" rel="noreferrer" data-i18n-en="GitHub Repository ↗" data-i18n-zh="开源仓库 ↗">GitHub Repository ↗</a>
+            <a class="button button-ghost" href="/projects/dataevolver.html" data-i18n-en="Method Story ↗" data-i18n-zh="深度解读 ↗">Method Story ↗</a>
           </div>
           <div class="hero-socials reveal" aria-label="Research profiles">
-            <a href="https://www.linkedin.com/" target="_blank" rel="noreferrer"><b>in</b>LinkedIn</a>
-            <a href="https://scholar.google.com/" target="_blank" rel="noreferrer"><b>G</b>Scholar</a>
-            <a href="https://github.com/yourusername" target="_blank" rel="noreferrer"><b>GH</b>GitHub</a>
-            <a href="https://orcid.org/" target="_blank" rel="noreferrer"><b>iD</b>ORCID</a>
+            <a href="https://github.com/Kamisato520" target="_blank" rel="noreferrer"><b>GH</b>GitHub</a>
+            <a href="https://arxiv.org/abs/2605.01789" target="_blank" rel="noreferrer"><b>arXiv</b>2605.01789</a>
+            <a href="https://pris-cv.github.io/DataEvolver/" target="_blank" rel="noreferrer"><b>Site</b>Project Page</a>
+            <a href="https://openreview.net/forum?id=8ppusILCIH" target="_blank" rel="noreferrer"><b>OR</b>OpenReview</a>
           </div>
         </div>
         <div class="availability reveal" aria-label="Availability">
-          <div class="opportunity"><b>NOW</b><p><strong>Research collaborations</strong><br>Open to ambitious, interdisciplinary ideas.</p></div>
-          <div class="opportunity"><b>NEXT</b><p><strong>Career opportunities</strong><br>Describe the roles, locations or timelines you seek.</p></div>
+          <div class="opportunity"><b>NOW</b><p><strong data-i18n-en="Research Collaboration" data-i18n-zh="学术与技术合作">Research Collaboration</strong><br><span data-i18n-en="Open for CV/AIGC, OPD distillation & synthetic data discussions." data-i18n-zh="欢迎交流 CV/AIGC、On-Policy 蒸馏与合成数据算法。">Open for CV/AIGC, OPD distillation & synthetic data discussions.</span></p></div>
+          <div class="opportunity"><b>NEXT</b><p><strong data-i18n-en="BUPT-TeleAI M.S. Program" data-i18n-zh="BUPT-TeleAI 卓越计划">BUPT-TeleAI M.S. Program</strong><br><span data-i18n-en="Incoming M.S. student (2026.09-2029.07) in AIGC & visual models." data-i18n-zh="2026.09 入学，联合攻关生成式视觉与数据引擎。">Incoming M.S. student (2026.09-2029.07) in AIGC & visual models.</span></p></div>
         </div>
       </div>
-      <a class="scroll-cue" href="#research"><span>Scroll to research</span><i></i></a>
+      <a class="scroll-cue" href="#research"><span data-i18n-en="Scroll to research" data-i18n-zh="向下探索研究领域">Scroll to research</span><i></i></a>
     </section>
 
     <div class="home-ticker" aria-label="Research topics"><div class="home-ticker-track">
-      <span>World Models</span><i>✦</i><span>Scientific AI</span><i>✦</i><span>Multimodal Learning</span><i>✦</i><span>3D Perception</span><i>✦</i><span>Reliable Intelligence</span><i>✦</i>
-      <span aria-hidden="true">World Models</span><i aria-hidden="true">✦</i><span aria-hidden="true">Scientific AI</span><i aria-hidden="true">✦</i><span aria-hidden="true">Multimodal Learning</span><i aria-hidden="true">✦</i><span aria-hidden="true">3D Perception</span><i aria-hidden="true">✦</i><span aria-hidden="true">Reliable Intelligence</span><i aria-hidden="true">✦</i>
+      <span>Synthetic Data Engine</span><i>✦</i><span>On-Policy Distillation</span><i>✦</i><span>24 Bounded Actions</span><i>✦</i><span>Traj-MCPO</span><i>✦</i><span>Qwen-Image-Edit LoRA</span><i>✦</i>
+      <span aria-hidden="true">Synthetic Data Engine</span><i aria-hidden="true">✦</i><span aria-hidden="true">On-Policy Distillation</span><i aria-hidden="true">✦</i><span aria-hidden="true">24 Bounded Actions</span><i aria-hidden="true">✦</i><span aria-hidden="true">Traj-MCPO</span><i aria-hidden="true">✦</i><span aria-hidden="true">Qwen-Image-Edit LoRA</span><i aria-hidden="true">✦</i>
     </div></div>
 
     <section class="section research-overview" id="research" aria-labelledby="research-title">
       <div class="shell">
-        <header class="section-heading section-heading-light reveal"><div><p class="eyebrow"><span></span>Research atlas</p><h2 id="research-title">One question,<br><em>many sensing spaces.</em></h2></div><div><p>Use these cards to show how your research areas connect rather than presenting them as an unrelated list.</p><a class="section-action section-action-dark" href="/research/">Open the interactive atlas <span>↗</span></a></div></header>
+        <header class="section-heading section-heading-light reveal">
+          <div>
+            <p class="eyebrow"><span></span><span data-i18n-en="Research Directions" data-i18n-zh="核心研究方向">Research Directions</span></p>
+            <h2 id="research-title" data-i18n-en="Goal-driven intelligence,<br><em>recorded loop systems.</em>" data-i18n-zh="目标驱动智能，<br><em>有记录的闭环系统。</em>">Goal-driven intelligence,<br><em>recorded loop systems.</em></h2>
+          </div>
+          <div>
+            <p data-i18n-en="Bridging generative vision models, on-policy trajectory alignment, and controllable synthetic data engines." data-i18n-zh="贯通生成式视觉大模型、On-Policy 策略轨迹对齐与可控合成数据引擎。">Bridging generative vision models, on-policy trajectory alignment, and controllable synthetic data engines.</p>
+            <a class="section-action section-action-dark" href="/research/" data-i18n-en="Explore Research Atlas <span>↗</span>" data-i18n-zh="查看完整研究地图 <span>↗</span>">Explore Research Atlas <span>↗</span></a>
+          </div>
+        </header>
         <div class="research-grid">
-          <a class="research-card reveal" data-tilt href="/research/#earth-observation"><span class="card-number">01</span><img class="research-visual" src="/assets/images/directions/earth-observation.svg" alt="Orbital sensing around a digital Earth" loading="lazy"><div class="research-copy"><span class="research-tag">Planetary context</span><h3>Earth Observation</h3><p>Learning reliable representations from satellite and aerial measurements.</p></div></a>
-          <a class="research-card reveal" data-tilt href="/research/#spatial-intelligence"><span class="card-number">02</span><img class="research-visual" src="/assets/images/directions/spatial-intelligence.svg" alt="A semantic point-cloud city" loading="lazy"><div class="research-copy"><span class="research-tag">Geometry and action</span><h3>Spatial Intelligence</h3><p>Building models that reason across 3D structure, motion and interaction.</p></div></a>
-          <a class="research-card reveal" data-tilt href="/research/#spherical-perception"><span class="card-number">03</span><img class="research-visual" src="/assets/images/directions/spherical-perception.svg" alt="Signals distributed over a sphere" loading="lazy"><div class="research-copy"><span class="research-tag">Intrinsic geometry</span><h3>Spherical Perception</h3><p>Respecting non-Euclidean observation spaces in panoramic modeling.</p></div></a>
-          <a class="research-card reveal" data-tilt href="/research/#multimodal-learning"><span class="card-number">04</span><img class="research-visual" src="/assets/images/directions/multimodal-learning.svg" alt="Multiple sensing streams converging" loading="lazy"><div class="research-copy"><span class="research-tag">Sensor synergy</span><h3>Multimodal Learning</h3><p>Fusing complementary signals without erasing their distinct structure.</p></div></a>
-          <a class="research-card reveal" data-tilt href="/research/#dense-prediction"><span class="card-number">05</span><img class="research-visual" src="/assets/images/directions/dense-prediction.svg" alt="A scene separated into semantic regions" loading="lazy"><div class="research-copy"><span class="research-tag">Structured outputs</span><h3>Dense Prediction</h3><p>Turning pixels, voxels and points into useful semantic explanations.</p></div></a>
-          <a class="research-card reveal" data-tilt href="/research/#robust-learning"><span class="card-number">06</span><img class="research-visual" src="/assets/images/directions/robust-learning.svg" alt="A family of controlled data transformations" loading="lazy"><div class="research-copy"><span class="research-tag">Beyond the benchmark</span><h3>Robust Learning</h3><p>Designing systems that remain useful under shift, scarcity and noise.</p></div></a>
-          <a class="research-card reveal" data-tilt href="/research/#scientific-ai"><span class="card-number">07</span><img class="research-visual" src="/assets/images/directions/scientific-ai.svg" alt="A neural field over a scientific lattice" loading="lazy"><div class="research-copy"><span class="research-tag">Discovery systems</span><h3>Scientific AI</h3><p>Connecting machine learning with interpretable scientific structure.</p></div></a>
+          <a class="research-card reveal" data-tilt href="/research/#opd-distillation">
+            <span class="card-number">01</span>
+            <img class="research-visual" src="/assets/images/directions/spatial-intelligence.svg" alt="On-Policy Distillation" loading="lazy">
+            <div class="research-copy">
+              <span class="research-tag" data-i18n-en="Policy Alignment" data-i18n-zh="策略对齐">Policy Alignment</span>
+              <h3 data-i18n-en="On-Policy Distillation (OPD)" data-i18n-zh="On-Policy 蒸馏 (OPD)">On-Policy Distillation (OPD)</h3>
+              <p data-i18n-en="Aligning generative student models on self-sampled trajectories to boost quality and consistency." data-i18n-zh="对齐生成模型学徒在自采样轨迹上的行为，提升图像与视频生成的质量与一致性。">Aligning generative student models on self-sampled trajectories to boost quality and consistency.</p>
+            </div>
+          </a>
+          <a class="research-card reveal" data-tilt href="/research/#world-generation">
+            <span class="card-number">02</span>
+            <img class="research-visual" src="/assets/images/directions/spherical-perception.svg" alt="World Generation Models" loading="lazy">
+            <div class="research-copy">
+              <span class="research-tag" data-i18n-en="Generative Dynamics" data-i18n-zh="生成动态">Generative Dynamics</span>
+              <h3 data-i18n-en="World Generation Models" data-i18n-zh="可控视觉世界模型">World Generation Models</h3>
+              <p data-i18n-en="Building image and video world models with 3D spatial-temporal consistency and environment rendering." data-i18n-zh="构建具备 3D 时空一致性与可控真实感的图像与视频世界生成模型。">Building image and video world models with 3D spatial-temporal consistency and environment rendering.</p>
+            </div>
+          </a>
+          <a class="research-card reveal" data-tilt href="/research/#synthetic-data-engine">
+            <span class="card-number">03</span>
+            <img class="research-visual" src="/assets/images/directions/robust-learning.svg" alt="Synthetic Data Engine" loading="lazy">
+            <div class="research-copy">
+              <span class="research-tag" data-i18n-en="DataEvolver Lead Work" data-i18n-zh="DataEvolver 代表作">DataEvolver Lead Work</span>
+              <h3 data-i18n-en="Synthetic Data Engines" data-i18n-zh="合成数据自演化引擎">Synthetic Data Engines</h3>
+              <p data-i18n-en="Replacing manual Blender tuning with VLM/CV review gates, 24 bounded action space, and downstream feedback loops." data-i18n-zh="以 VLM/CV 评审门控与 24 有界动作空间替代人工微调，闭环提升下游客观指标 (+1.03 dB PSNR)。">Replacing manual Blender tuning with VLM/CV review gates, 24 bounded action space, and downstream feedback loops.</p>
+            </div>
+          </a>
+          <a class="research-card reveal" data-tilt href="/research/#multimodal-agents">
+            <span class="card-number">04</span>
+            <img class="research-visual" src="/assets/images/directions/multimodal-learning.svg" alt="Multimodal UI Agents" loading="lazy">
+            <div class="research-copy">
+              <span class="research-tag" data-i18n-en="Autonomous Agent" data-i18n-zh="自主智能体">Autonomous Agent</span>
+              <h3 data-i18n-en="Multimodal UI &amp; Action Agents" data-i18n-zh="多模态 UI 与长序列 Agent">Multimodal UI &amp; Action Agents</h3>
+              <p data-i18n-en="Manager/Operator architectures equipped with persistent Tips and Shortcuts memory for mobile automation." data-i18n-zh="基于 Manager/Operator 架构与 Tips/Shortcuts 记忆库，实现 90.4% 动作准确率的移动自动化。">Manager/Operator architectures equipped with persistent Tips and Shortcuts memory for mobile automation.</p>
+            </div>
+          </a>
         </div>
       </div>
     </section>
 
     <section class="section publications-section" id="publications" aria-labelledby="publications-title">
       <div class="shell">
-        <header class="section-heading reveal"><div><p class="eyebrow"><span></span>Selected work</p><h2 id="publications-title">Featured <em>publications.</em></h2></div><div><p>Use full-width visual stories for your most important work, followed by a compact complete record.</p><a class="section-action" href="/publications/">Search all publications <span>↗</span></a></div></header>
+        <header class="section-heading reveal">
+          <div>
+            <p class="eyebrow"><span></span><span data-i18n-en="Selected Research" data-i18n-zh="代表性学术成果">Selected Research</span></p>
+            <h2 id="publications-title" data-i18n-en="Featured <em>publications.</em>" data-i18n-zh="精选 <em>论文与出刊。</em>">Featured <em>publications.</em></h2>
+          </div>
+          <div>
+            <p data-i18n-en="Rigorous quantitative evidence and peer-reviewed presentations." data-i18n-zh="经严谨客观验证的量化成果与学术会议报告。">Rigorous quantitative evidence and peer-reviewed presentations.</p>
+            <a class="section-action" href="/publications/" data-i18n-en="View All Publications <span>↗</span>" data-i18n-zh="查看全部论文 <span>↗</span>">View All Publications <span>↗</span></a>
+          </div>
+        </header>
+
         <div class="featured-publications">
-          <article class="feature-paper feature-paper-wide reveal" data-publication-id="world-models"><figure class="paper-visual"><img class="paper-ambient" src="/assets/images/publications/world-models.svg" alt="" aria-hidden="true" loading="lazy"><img class="paper-artwork" src="/assets/images/publications/world-models.svg" alt="A world model predicting multiple agent futures" loading="lazy"></figure><div class="paper-meta"><span>Example Journal · Lead author</span><time>2026</time></div><h3><a href="/projects/featured-project/">Learning structured world models from sparse multimodal observations.</a></h3><div class="paper-footer"><p class="paper-authors"><strong>Your Name</strong>, Collaborator A, Collaborator B</p><div class="paper-links"><a href="/projects/featured-project/">Project ↗</a><a href="/publications/">BibTeX ↗</a></div></div></article>
-          <article class="feature-paper feature-paper-wide reveal" data-publication-id="sphere-native"><figure class="paper-visual"><img class="paper-ambient" src="/assets/images/publications/sphere-native.svg" alt="" aria-hidden="true" loading="lazy"><img class="paper-artwork" src="/assets/images/publications/sphere-native.svg" alt="A sphere-native representation with geometric paths" loading="lazy"></figure><div class="paper-meta"><span>Conference · Oral</span><time>2026</time></div><h3><a href="/publications/">Sphere-native representation learning for panoramic perception.</a></h3><div class="paper-footer"><p class="paper-authors"><strong>Your Name</strong>, Collaborator C</p><div class="paper-links"><a href="/publications/">Paper ↗</a><span class="status-chip">Oral</span></div></div></article>
-          <article class="feature-paper feature-paper-wide reveal" data-publication-id="medical-ai"><figure class="paper-visual"><img class="paper-ambient" src="/assets/images/publications/medical-ai.svg" alt="" aria-hidden="true" loading="lazy"><img class="paper-artwork" src="/assets/images/publications/medical-ai.svg" alt="Volumetric medical segmentation with uncertainty contours" loading="lazy"></figure><div class="paper-meta"><span>Medical Imaging Journal</span><time>2025</time></div><h3><a href="/projects/medical-ai/">Uncertainty-aware volumetric segmentation with sparse supervision.</a></h3><div class="paper-footer"><p class="paper-authors">Collaborator D, <strong>Your Name</strong>, Collaborator E</p><div class="paper-links"><a href="/projects/medical-ai/">Project ↗</a><a href="/publications/">Code ↗</a></div></div></article>
-          <article class="feature-paper feature-paper-wide reveal" data-publication-id="scientific-discovery"><figure class="paper-visual"><img class="paper-ambient" src="/assets/images/publications/scientific-ai.svg" alt="" aria-hidden="true" loading="lazy"><img class="paper-artwork" src="/assets/images/publications/scientific-ai.svg" alt="Neural predictions over a physical lattice" loading="lazy"></figure><div class="paper-meta"><span>Scientific AI · Preprint</span><time>2025</time></div><h3><a href="/publications/">Learning symmetry-aware fields for scientific discovery.</a></h3><div class="paper-footer"><p class="paper-authors"><strong>Your Name</strong>, Collaborator F</p><div class="paper-links"><a href="/publications/">Preprint ↗</a><span class="status-chip">Under review</span></div></div></article>
-          <article class="feature-paper feature-paper-wide reveal" data-publication-id="multimodal-foundation"><figure class="paper-visual"><img class="paper-ambient" src="/assets/images/publications/multimodal-foundation.svg" alt="" aria-hidden="true" loading="lazy"><img class="paper-artwork" src="/assets/images/publications/multimodal-foundation.svg" alt="Multiple scientific modalities connected to a shared latent space" loading="lazy"></figure><div class="paper-meta"><span>Transactions on Machine Learning</span><time>2025</time></div><h3><a href="/publications/">A multimodal foundation model for heterogeneous scientific signals.</a></h3><div class="paper-footer"><p class="paper-authors"><strong>Your Name</strong>, Research Team</p><div class="paper-links"><a href="/publications/">Paper ↗</a><a href="/projects/">Demo ↗</a></div></div></article>
-          <article class="feature-paper feature-paper-compact reveal" data-publication-id="data-centric"><figure class="paper-visual"><img class="paper-ambient" src="/assets/images/directions/robust-learning.svg" alt="" aria-hidden="true" loading="lazy"><img class="paper-artwork" src="/assets/images/directions/robust-learning.svg" alt="Controlled transformations for robust learning" loading="lazy"></figure><div class="paper-meta"><span>Data-centric AI</span><time>2024</time></div><h3><a href="/publications/">Data matters: diagnosing representation failures under distribution shift.</a></h3><div class="paper-footer"><p class="paper-authors"><strong>Your Name</strong>, Collaborator G</p><div class="paper-links"><a href="/publications/">Paper ↗</a></div></div></article>
-          <article class="feature-paper feature-paper-compact reveal" data-publication-id="efficient-learning"><figure class="paper-visual"><img class="paper-ambient" src="/assets/images/directions/scientific-ai.svg" alt="" aria-hidden="true" loading="lazy"><img class="paper-artwork" src="/assets/images/directions/scientific-ai.svg" alt="An efficient neural field architecture" loading="lazy"></figure><div class="paper-meta"><span>Efficient Learning</span><time>2024</time></div><h3><a href="/publications/">Efficient state-space models for high-resolution scientific data.</a></h3><div class="paper-footer"><p class="paper-authors"><strong>Your Name</strong>, Collaborator H</p><div class="paper-links"><a href="/publications/">Paper ↗</a><a href="/projects/">Code ↗</a></div></div></article>
+          <article class="feature-paper feature-paper-wide reveal" data-publication-id="dataevolver">
+            <figure class="paper-visual">
+              <img class="paper-ambient" src="/assets/images/project_showcase.png" alt="" aria-hidden="true" loading="lazy">
+              <img class="paper-artwork" src="/assets/images/project_showcase.png" alt="DataEvolver system showcase" loading="lazy">
+            </figure>
+            <div class="paper-meta">
+              <span data-i18n-en="AIDataSci 2026, KDD 2026 Workshop · First Author (Equal)" data-i18n-zh="KDD 2026 Workshop (AIDataSci) · 第一作者（共同一作）">AIDataSci 2026, KDD 2026 Workshop · First Author (Equal)</span>
+              <time>2026</time>
+            </div>
+            <h3><a href="/projects/dataevolver.html" data-i18n-en="DataEvolver: Let Your Data Build and Improve Itself via Goal-Driven Loop Agents" data-i18n-zh="DataEvolver：目标驱动的闭环视觉数据自演化引擎">DataEvolver: Let Your Data Build and Improve Itself via Goal-Driven Loop Agents</a></h3>
+            <div class="paper-footer">
+              <p class="paper-authors"><strong>Qisong Zhang*</strong>, Wenzhuo Wu*, Zhuangzhuang Jia, Yunhao Yang, Shuo Zhang, Huayu Zhang, Xianghao Zang, Zhixiang He, Zhongjiang He, Kongming Liang, Zhanyu Ma</p>
+              <div class="paper-links">
+                <a href="https://arxiv.org/abs/2605.01789" target="_blank" rel="noreferrer">arXiv ↗</a>
+                <a href="https://github.com/PRIS-CV/DataEvolver" target="_blank" rel="noreferrer">Code ↗</a>
+                <a href="https://pris-cv.github.io/DataEvolver/" target="_blank" rel="noreferrer">Project ↗</a>
+                <a href="/projects/dataevolver.html" data-i18n-en="Story ↗" data-i18n-zh="故事解读 ↗">Story ↗</a>
+                <span class="status-chip" data-i18n-en="KDD Oral &amp; BAAI Poster" data-i18n-zh="KDD Oral &amp; BAAI 海报">KDD Oral &amp; BAAI Poster</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="feature-paper feature-paper-wide reveal" data-publication-id="traj-mcpo">
+            <figure class="paper-visual">
+              <img class="paper-ambient" src="/assets/images/directions/dense-prediction.svg" alt="" aria-hidden="true" loading="lazy">
+              <img class="paper-artwork" src="/assets/images/directions/dense-prediction.svg" alt="Traj-MCPO policy alignment" loading="lazy">
+            </figure>
+            <div class="paper-meta">
+              <span data-i18n-en="ACM MM 2026 · Second Author" data-i18n-zh="ACM MM 2026 在审 · 第二作者">ACM MM 2026 · Second Author</span>
+              <time>2026</time>
+            </div>
+            <h3><a href="/publications/" data-i18n-en="Traj-MCPO: Trajectory-wise Marginal Consistent Policy Optimization" data-i18n-zh="Traj-MCPO：轨迹级边际一致性策略优化">Traj-MCPO: Trajectory-wise Marginal Consistent Policy Optimization</a></h3>
+            <div class="paper-footer">
+              <p class="paper-authors">Shuo Zhang, <strong>Qisong Zhang</strong>, Huayu Zhang, LanXiang Zhou, Xianghao Zang, Zhongjiang He, Zhixiang He, Chi Zhang, Tianwei Cao, Kongming Liang, Zhanyu Ma</p>
+              <div class="paper-links">
+                <a href="/publications/">Details ↗</a>
+                <span class="status-chip" data-i18n-en="Under Review, ACM MM 2026" data-i18n-zh="ACM MM 2026 在审">Under Review, ACM MM 2026</span>
+              </div>
+            </div>
+          </article>
         </div>
-        <div class="complete-publications reveal" aria-labelledby="complete-publications-title"><div class="complete-publications-heading"><div><p class="eyebrow"><span></span>Complete record</p><h3 id="complete-publications-title">Additional publications.</h3></div><p>Example entries · replace with your full record</p></div><ol class="home-publication-list">
-          <li class="home-publication" data-publication-id="uncertainty"><div class="home-publication-meta"><time>2024</time><span>Workshop</span></div><div><h4><a href="/publications/">Calibrating dense predictions in open-world environments.</a></h4><p><strong>Your Name</strong>, Collaborator I</p></div><div class="home-publication-links"><a href="/publications/">Paper ↗</a></div></li>
-          <li class="home-publication" data-publication-id="benchmark"><div class="home-publication-meta"><time>2023</time><span>Dataset Track</span></div><div><h4><a href="/projects/">A benchmark for multimodal reasoning under sensor failure.</a></h4><p>Collaborator J, <strong>Your Name</strong></p></div><div class="home-publication-links"><a href="/projects/">Dataset ↗</a></div></li>
-        </ol></div>
-        <div class="publications-cta reveal"><p>The dedicated library provides year, venue and topic filters, direct links and one-click BibTeX copying.</p><a class="button button-primary" href="/publications/">Open searchable library ↗</a></div>
       </div>
     </section>
 
-    <section class="section projects-section" id="projects" aria-labelledby="projects-title"><div class="shell"><header class="section-heading section-heading-light reveal"><div><p class="eyebrow"><span></span>Research artifacts</p><h2 id="projects-title">Methods made<br><em>tangible.</em></h2></div><div><p>Pair publications with datasets, code, demos and clear visual explanations.</p><a class="section-action section-action-dark" href="/projects/">View all projects <span>↗</span></a></div></header>
-      <article class="project-card reveal"><a class="project-media" href="/projects/featured-project/"><img src="/assets/images/publications/world-models.svg" alt="World-model project visualization" loading="lazy"><span>Explore project <i>↗</i></span></a><div class="project-content"><div class="project-label"><span>Featured method</span><time>2026</time></div><h3>Atlas<em>World</em></h3><p>An example project page for a multimodal world model that predicts structured futures.</p><dl class="project-stats"><div><dt>Modalities</dt><dd>4</dd></div><div><dt>Scenarios</dt><dd>120</dd></div><div><dt>Open source</dt><dd>Yes</dd></div></dl><div class="project-links"><a href="/projects/featured-project/">Project page ↗</a><a href="/publications/">Paper ↗</a></div></div></article>
-      <article class="project-card reveal"><a class="project-media" href="/projects/medical-ai/"><img src="/assets/images/publications/medical-ai.svg" alt="Medical AI project visualization" loading="lazy"><span>Explore project <i>↗</i></span></a><div class="project-content"><div class="project-label"><span>Scientific benchmark</span><time>2025</time></div><h3>Med<em>Field</em></h3><p>An example benchmark page for uncertainty-aware volumetric medical segmentation.</p><dl class="project-stats"><div><dt>Volumes</dt><dd>480</dd></div><div><dt>Structures</dt><dd>12</dd></div><div><dt>Tasks</dt><dd>3</dd></div></dl><div class="project-links"><a href="/projects/medical-ai/">Project page ↗</a><a href="/publications/">Paper ↗</a></div></div></article>
-    </div></section>
+    <section class="section projects-section" id="projects" aria-labelledby="projects-title">
+      <div class="shell">
+        <header class="section-heading section-heading-light reveal">
+          <div>
+            <p class="eyebrow"><span></span><span data-i18n-en="Engineering Artifacts" data-i18n-zh="项目工程与系统">Engineering Artifacts</span></p>
+            <h2 id="projects-title" data-i18n-en="Systems &amp;<br><em>data engines.</em>" data-i18n-zh="系统与<br><em>数据引擎。</em>">Systems &amp;<br><em>data engines.</em></h2>
+          </div>
+          <div>
+            <p data-i18n-en="Deploying vision-language agents, multi-adapter LoRA systems, and autonomous UI executors." data-i18n-zh="落地多模态 Agent、多 Adapter 视角微调系统与移动端自动化智能体。">Deploying vision-language agents, multi-adapter LoRA systems, and autonomous UI executors.</p>
+            <a class="section-action section-action-dark" href="/projects/" data-i18n-en="View All Projects <span>↗</span>" data-i18n-zh="查看全部项目 <span>↗</span>">View All Projects <span>↗</span></a>
+          </div>
+        </header>
 
-    <section class="section news-section" id="news" aria-labelledby="news-title"><div class="shell split-section"><header class="sticky-heading reveal"><p class="eyebrow"><span></span>Latest signals</p><h2 id="news-title">Research<br><em>news.</em></h2><p>Keep this section selective: awards, releases and major publication milestones.</p><a class="section-action" href="/research/#timeline">View timeline <span>↗</span></a></header><div class="timeline">
-      <article class="timeline-item reveal"><time datetime="2026-06">Jun 2026</time><span></span><p><strong>AtlasWorld</strong> code and interactive demo released.</p></article>
-      <article class="timeline-item reveal"><time datetime="2026-03">Mar 2026</time><span></span><p><strong>Sphere-native perception</strong> selected for an oral presentation.</p></article>
-      <article class="timeline-item reveal"><time datetime="2025-11">Nov 2025</time><span></span><p><strong>MedField</strong> benchmark accepted to the dataset track.</p></article>
-    </div></div></section>
+        <article class="project-card reveal">
+          <a class="project-media" href="/projects/dataevolver.html">
+            <img src="/assets/images/project_showcase.png" alt="DataEvolver showcase image" loading="lazy">
+            <span>Explore DataEvolver <i>↗</i></span>
+          </a>
+          <div class="project-content">
+            <div class="project-label">
+              <span data-i18n-en="Synthetic Data Engine" data-i18n-zh="合成数据引擎">Synthetic Data Engine</span>
+              <time>2026</time>
+            </div>
+            <h3>Data<em>Evolver</em></h3>
+            <p data-i18n-en="Closed-loop synthetic data construction with VLM/CV review and 24 bounded corrective actions. Improved SpatialEdit PSNR by +1.03 dB over Public LoRA." data-i18n-zh="基于 VLM/CV 评审与 24 有界动作空间的闭环数据构建系统，相对 Public LoRA 实现 +1.03 dB PSNR 的客观提升。">Closed-loop synthetic data construction with VLM/CV review and 24 bounded corrective actions. Improved SpatialEdit PSNR by +1.03 dB over Public LoRA.</p>
+            <dl class="project-stats">
+              <div><dt data-i18n-en="Action Space" data-i18n-zh="动作空间">Action Space</dt><dd>24</dd></div>
+              <div><dt data-i18n-en="PSNR Gain" data-i18n-zh="PSNR 提升">PSNR Gain</dt><dd>+1.03 dB</dd></div>
+              <div><dt data-i18n-en="Accepted Pairs" data-i18n-zh="最终接受集">Accepted Pairs</dt><dd>325</dd></div>
+            </dl>
+            <div class="project-links">
+              <a href="/projects/dataevolver.html" data-i18n-en="Project Page ↗" data-i18n-zh="深度解读 ↗">Project Page ↗</a>
+              <a href="https://github.com/PRIS-CV/DataEvolver" target="_blank" rel="noreferrer" data-i18n-en="Code ↗" data-i18n-zh="开源代码 ↗">Code ↗</a>
+              <a href="https://arxiv.org/abs/2605.01789" target="_blank" rel="noreferrer" data-i18n-en="Paper ↗" data-i18n-zh="论文 ↗">Paper ↗</a>
+            </div>
+          </div>
+        </article>
 
-    <section class="section service-section" id="service" aria-labelledby="service-title"><div class="shell"><header class="section-heading reveal"><div><p class="eyebrow"><span></span>Academic community</p><h2 id="service-title">Service &amp;<br><em>leadership.</em></h2></div><p>Show only roles that help readers understand how you contribute to your research community.</p></header><div class="service-grid">
-      <article class="service-card reveal"><p class="card-kicker">Membership</p><ul><li><strong>Professional society</strong><span>Member · since 2024</span></li><li><strong>Research network</strong><span>Working group contributor</span></li></ul></article>
-      <article class="service-card reveal"><p class="card-kicker">Peer review</p><ul><li><strong>Selected journals</strong><span>Journal A · Journal B · Journal C</span></li><li><strong>Selected conferences</strong><span>Conference A · Conference B</span></li></ul></article>
-      <article class="service-card reveal"><p class="card-kicker">Community</p><div class="conference-cloud"><span>Workshop</span><span>Mentoring</span><span>Open source</span><span>Seminar</span><span>Outreach</span></div><p class="service-note">Replace generic labels with the activities that best communicate your academic citizenship.</p></article>
-    </div></div></section>
+        <article class="project-card reveal">
+          <a class="project-media" href="/projects/">
+            <img src="/assets/images/directions/spatial-intelligence.svg" alt="Multi-task LoRA system" loading="lazy">
+            <span>Explore Multi-task LoRA <i>↗</i></span>
+          </a>
+          <div class="project-content">
+            <div class="project-label">
+              <span data-i18n-en="TeleAI Internship Project" data-i18n-zh="TeleAI 实习研发">TeleAI Internship Project</span>
+              <time>2025 - Present</time>
+            </div>
+            <h3>Multi-task <em>LoRA</em></h3>
+            <p data-i18n-en="Fine-tuned 30B Qwen-Image-Edit with 11 angle-specific LoRA models, Preset LoRA curriculum learning, and Additive Rehearsal for rotation and removal." data-i18n-zh="基于 30B Qwen-Image-Edit 训练 11 个角度特定 LoRA 模型，引入 Preset LoRA 课程学习与 Additive Rehearsal 克服灾难性遗忘。">Fine-tuned 30B Qwen-Image-Edit with 11 angle-specific LoRA models, Preset LoRA curriculum learning, and Additive Rehearsal for rotation and removal.</p>
+            <dl class="project-stats">
+              <div><dt data-i18n-en="Foundation" data-i18n-zh="基座模型">Foundation</dt><dd>30B</dd></div>
+              <div><dt data-i18n-en="LoRA Models" data-i18n-zh="Adapter 数量">LoRA Models</dt><dd>11</dd></div>
+              <div><dt data-i18n-en="Angle Range" data-i18n-zh="旋转角度">Angle Range</dt><dd>30-180°</dd></div>
+            </dl>
+            <div class="project-links">
+              <a href="/projects/" data-i18n-en="System Overview ↗" data-i18n-zh="系统概览 ↗">System Overview ↗</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
 
-    <section class="contact-section" id="contact" aria-labelledby="contact-title"><div class="contact-glow" aria-hidden="true"></div><div class="marquee" aria-hidden="true"><div>BUILDING INTELLIGENT SYSTEMS · BUILDING INTELLIGENT SYSTEMS · BUILDING INTELLIGENT SYSTEMS · </div></div><div class="shell contact-inner reveal"><p class="eyebrow">Have an idea?</p><h2 id="contact-title">Let's explore it<br><em>together.</em></h2><p>Replace this text with a direct invitation for collaboration, mentoring, speaking or career opportunities.</p><a class="email-link" href="mailto:hello@example.com">hello@example.com <span>↗</span></a></div>
-<footer class="site-footer shell"><a class="template-origin" href="https://github.com/zhuqinfeng1999/interactive-academic-portfolio" target="_blank" rel="noreferrer" aria-label="View the Spatialfolio template on GitHub"><span class="template-origin-icon" aria-hidden="true"></span><span class="template-origin-copy"><span class="template-origin-kicker">Template provenance</span><strong>Built with Spatialfolio</strong><span class="template-origin-detail">Academic portfolio template by Qinfeng Zhu</span></span><span class="template-origin-arrow" aria-hidden="true">↗</span></a><div class="footer-links"><a href="https://www.linkedin.com/" target="_blank" rel="noreferrer">LinkedIn ↗</a><a href="https://scholar.google.com/" target="_blank" rel="noreferrer">Google Scholar ↗</a><a href="https://orcid.org/" target="_blank" rel="noreferrer">ORCID ↗</a><a href="https://github.com/yourusername" target="_blank" rel="noreferrer">GitHub ↗</a></div><div class="footer-meta"><span>© <span data-year>2026</span> Your Name</span><a href="#home">Back to top ↑</a></div></footer>
+    <section class="section news-section" id="experience" aria-labelledby="exp-title">
+      <div class="shell split-section">
+        <header class="sticky-heading reveal">
+          <p class="eyebrow"><span></span><span data-i18n-en="Background &amp; Timeline" data-i18n-zh="个人履历与时间轴">Background &amp; Timeline</span></p>
+          <h2 id="exp-title" data-i18n-en="Education &amp;<br><em>internships.</em>" data-i18n-zh="教育背景与<br><em>研究实习。</em>">Education &amp;<br><em>internships.</em></h2>
+          <p data-i18n-en="Academic training at BUPT & R&D experience at TeleAI." data-i18n-zh="北京邮电大学学术培养与中国电信 TeleAI 研究研发实习经历。">Academic training at BUPT & R&D experience at TeleAI.</p>
+        </header>
+        <div class="timeline">
+          <article class="timeline-item reveal">
+            <time datetime="2026-09">2026.09 - 2029.07</time>
+            <span></span>
+            <p>
+              <strong data-i18n-en="Beijing University of Posts and Telecommunications (BUPT)" data-i18n-zh="北京邮电大学 (BUPT)">Beijing University of Posts and Telecommunications (BUPT)</strong><br>
+              <span data-i18n-en="Incoming M.S. Student · Excellent Engineer Program (Jointly with TeleAI)" data-i18n-zh="待入学硕士研究生 · 卓越工程师联合培养计划 (与中国电信 TeleAI 联合培养)">Incoming M.S. Student · Excellent Engineer Program (Jointly with TeleAI)</span>
+            </p>
+          </article>
+          <article class="timeline-item reveal">
+            <time datetime="2026-03">2026.03 - 2026.05</time>
+            <span></span>
+            <p>
+              <strong data-i18n-en="Institute of Artificial Intelligence (TeleAI), China Telecom" data-i18n-zh="中国电信人工智能研究院 (TeleAI)">Institute of Artificial Intelligence (TeleAI), China Telecom</strong><br>
+              <span data-i18n-en="Data Algorithm Intern · DataEvolver Lead Developer" data-i18n-zh="数据算法实习生 · DataEvolver 项目核心研发">Data Algorithm Intern · DataEvolver Lead Developer</span>
+            </p>
+          </article>
+          <article class="timeline-item reveal">
+            <time datetime="2025-09">2025.09 - Present</time>
+            <span></span>
+            <p>
+              <strong data-i18n-en="Institute of Artificial Intelligence (TeleAI), China Telecom" data-i18n-zh="中国电信人工智能研究院 (TeleAI)">Institute of Artificial Intelligence (TeleAI), China Telecom</strong><br>
+              <span data-i18n-en="AI Algorithm Intern · Multi-task Image Editing LoRA Team" data-i18n-zh="AI 算法实习生 · 多任务图像编辑 LoRA 项目组">AI Algorithm Intern · Multi-task Image Editing LoRA Team</span>
+            </p>
+          </article>
+          <article class="timeline-item reveal">
+            <time datetime="2022-09">2022.09 - 2026.07</time>
+            <span></span>
+            <p>
+              <strong data-i18n-en="Beijing University of Posts and Telecommunications (BUPT)" data-i18n-zh="北京邮电大学 (BUPT)">Beijing University of Posts and Telecommunications (BUPT)</strong><br>
+              <span data-i18n-en="B.Eng. Candidate in Information Engineering · School of Artificial Intelligence" data-i18n-zh="信息工程工学学士 · 人工智能学院">B.Eng. Candidate in Information Engineering · School of Artificial Intelligence</span>
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section service-section" id="skills" aria-labelledby="skills-title">
+      <div class="shell">
+        <header class="section-heading reveal">
+          <div>
+            <p class="eyebrow"><span></span><span data-i18n-en="Technical Competencies" data-i18n-zh="专业技能与工具链">Technical Competencies</span></p>
+            <h2 id="skills-title" data-i18n-en="Technical <em>stack.</em>" data-i18n-zh="技术栈与<em>研发能力。</em>">Technical <em>stack.</em></h2>
+          </div>
+          <p data-i18n-en="Covering deep learning training, 3D synthetic rendering pipelines, RL post-training, and spec-driven AI coding." data-i18n-zh="涵盖深度学习训练、3D 合成渲染流水线、RL 策略优化与 Spec 规范驱动 AI Coding。">Covering deep learning training, 3D synthetic rendering pipelines, RL post-training, and spec-driven AI coding.</p>
+        </header>
+        <div class="service-grid">
+          <article class="service-card reveal">
+            <p class="card-kicker" data-i18n-en="Core Skill 01" data-i18n-zh="核心技能 01">Core Skill 01</p>
+            <h3 data-i18n-en="Programming &amp; AI Coding" data-i18n-zh="编程与 AI 辅助开发">Programming &amp; AI Coding</h3>
+            <p data-i18n-en="Python, C++, Java; Spec-driven AI coding with Claude Code, Codex, and Agent workflows." data-i18n-zh="精通 Python 深度学习与系统开发，熟悉 C++ / Java；熟练运用 Claude Code、Codex 等 Agent 工具进行规范驱动代码编写。">Python, C++, Java; Spec-driven AI coding with Claude Code, Codex, and Agent workflows.</p>
+          </article>
+          <article class="service-card reveal">
+            <p class="card-kicker" data-i18n-en="Core Skill 02" data-i18n-zh="核心技能 02">Core Skill 02</p>
+            <h3 data-i18n-en="Generative Vision &amp; 3D" data-i18n-zh="生成式视觉与 3D 流水线">Generative Vision &amp; 3D</h3>
+            <p data-i18n-en="Diffusion, DiT, Qwen-Image-Edit, FLUX, Hunyuan3D 2.1, SAM3, Blender rendering." data-i18n-zh="熟悉 Diffusion / DiT / Qwen-Image-Edit / FLUX 模型，精通 Hunyuan3D 2.1、SAM3 与 Blender 自动化渲染与合成流水线。">Diffusion, DiT, Qwen-Image-Edit, FLUX, Hunyuan3D 2.1, SAM3, Blender rendering.</p>
+          </article>
+          <article class="service-card reveal">
+            <p class="card-kicker" data-i18n-en="Core Skill 03" data-i18n-zh="核心技能 03">Core Skill 03</p>
+            <h3 data-i18n-en="LoRA &amp; Post-Training" data-i18n-zh="LoRA 与 Post-Training">LoRA &amp; Post-Training</h3>
+            <p data-i18n-en="Preset LoRA, Additive Rehearsal, OPD distillation, Traj-MCPO, SFT + RL (GRPO/PPO/DPO)." data-i18n-zh="擅长 Preset LoRA 课程学习、Additive Rehearsal、On-Policy 蒸馏 (OPD)、Traj-MCPO 及 GRPO / PPO 策略优化。">Preset LoRA, Additive Rehearsal, OPD distillation, Traj-MCPO, SFT + RL (GRPO/PPO/DPO).</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact-section" id="contact" aria-labelledby="contact-title">
+      <div class="contact-glow" aria-hidden="true"></div>
+      <div class="marquee" aria-hidden="true"><div>DATAEVOLVER · ON-POLICY DISTILLATION · WORLD MODELS · TELEAI &amp; BUPT · DATAEVOLVER · </div></div>
+      <div class="shell contact-inner reveal">
+        <p class="eyebrow" data-i18n-en="Open to Collaboration" data-i18n-zh="欢迎学术与技术交流">Open to Collaboration</p>
+        <h2 id="contact-title" data-i18n-en="Let's connect &amp;<br><em>collaborate.</em>" data-i18n-zh="探索生成式视觉<br><em>与数据闭环。</em>">Let's connect &amp;<br><em>collaborate.</em></h2>
+        <p data-i18n-en="Reachable by email. Feel free to reach out for research discussions or open-source projects." data-i18n-zh="可通过电子邮件联系我，欢迎交流学术研究成果与开源项目合作。">Reachable by email. Feel free to reach out for research discussions or open-source projects.</p>
+        <a class="email-link" href="mailto:2362589239@bupt.edu.cn">2362589239@bupt.edu.cn <span>↗</span></a>
+      </div>
+      <footer class="site-footer shell">
+        <a class="template-origin" href="https://github.com/zhuqinfeng1999/interactive-academic-portfolio" target="_blank" rel="noreferrer" aria-label="View the Spatialfolio template on GitHub">
+          <span class="template-origin-icon" aria-hidden="true"></span>
+          <span class="template-origin-copy">
+            <span class="template-origin-kicker">Template provenance</span>
+            <strong>Built with Spatialfolio</strong>
+            <span class="template-origin-detail">Academic portfolio template by Qinfeng Zhu</span>
+          </span>
+          <span class="template-origin-arrow" aria-hidden="true">↗</span>
+        </a>
+        <div class="footer-links">
+          <a href="https://github.com/Kamisato520" target="_blank" rel="noreferrer">GitHub ↗</a>
+          <a href="https://arxiv.org/abs/2605.01789" target="_blank" rel="noreferrer">arXiv ↗</a>
+          <a href="https://pris-cv.github.io/DataEvolver/" target="_blank" rel="noreferrer">DataEvolver ↗</a>
+        </div>
+        <div class="footer-meta">
+          <span>© <span data-year>2026</span> Qisong Zhang (张启松)</span>
+          <a href="#home" data-i18n-en="Back to top ↑" data-i18n-zh="返回顶部 ↑">Back to top ↑</a>
+        </div>
+      </footer>
     </section>
   </main>
 

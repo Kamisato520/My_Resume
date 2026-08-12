@@ -1,21 +1,110 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#06080c">
-  <meta name="description" content="A searchable, filterable and citable academic publication library.">
-  <title>Publications — Your Name</title><link rel="canonical" href="https://yourusername.github.io/publications/"><link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
-  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@300;400;500&family=Instrument+Serif:ital@0;1&family=Manrope:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/assets/css/cosmic.css?v=1"><link rel="stylesheet" href="/assets/css/subpages.css?v=1">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#06080c">
+  <meta name="description" content="Publications and research outputs by Qisong Zhang (张启松), including DataEvolver (KDD 2026 Workshop Oral) and Traj-MCPO (ACM MM 2026 Under Review).">
+  <title>Publications — Qisong Zhang (张启松)</title>
+  <link rel="canonical" href="https://kamisato520.github.io/publications/">
+  <link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@300;400;500&family=Instrument+Serif:ital@0;1&family=Manrope:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/css/cosmic.css?v=1">
+  <link rel="stylesheet" href="/assets/css/subpages.css?v=1">
+  <script src="/assets/js/i18n.js?v=1"></script>
 </head>
 <body>
-  <a class="skip-link" href="#main">Skip to content</a><div class="page-progress" aria-hidden="true"><i data-page-progress></i></div><div class="noise" aria-hidden="true"></div>
-  <header class="site-header" data-header><nav class="nav-pill" aria-label="Primary navigation"><a class="monogram" href="/" aria-label="Your Name — home"><span>YN</span></a><span class="nav-divider"></span><div class="nav-links" data-nav-links><a href="/">Home</a><a href="/research/">Research Atlas</a><a class="active" href="/publications/">Publications</a><a href="/projects/">Projects</a><a href="/explorer/">Explorer</a></div><span class="nav-divider nav-divider-end"></span><button class="command-trigger" data-command-trigger type="button" aria-label="Open site search"><span>Search</span><kbd>⌘K</kbd></button><a class="nav-contact" href="mailto:hello@example.com">Say hello ↗</a><button class="nav-toggle" type="button" aria-label="Open navigation" aria-expanded="false" data-nav-toggle><span></span><span></span></button></nav></header>
+  <a class="skip-link" href="#main" data-i18n-en="Skip to content" data-i18n-zh="跳转至主要内容">Skip to content</a>
+  <div class="page-progress" aria-hidden="true"><i data-page-progress></i></div>
+  <div class="noise" aria-hidden="true"></div>
+  <header class="site-header" data-header>
+    <nav class="nav-pill" aria-label="Primary navigation">
+      <a class="monogram" href="/" aria-label="Qisong Zhang — home"><span>QZ</span></a>
+      <span class="nav-divider"></span>
+      <div class="nav-links" data-nav-links>
+        <a href="/" data-i18n-en="Home" data-i18n-zh="首页">Home</a>
+        <a href="/research/" data-i18n-en="Research Atlas" data-i18n-zh="研究地图">Research Atlas</a>
+        <a class="active" href="/publications/" data-i18n-en="Publications" data-i18n-zh="发表论文">Publications</a>
+        <a href="/projects/" data-i18n-en="Projects" data-i18n-zh="项目大厅">Projects</a>
+        <a href="/explorer/" data-i18n-en="Explorer" data-i18n-zh="3D 探针">Explorer</a>
+      </div>
+      <span class="nav-divider nav-divider-end"></span>
+      <div class="lang-switch-container"></div>
+      <button class="command-trigger" data-command-trigger type="button" aria-label="Open site search"><span>Search</span><kbd>⌘K</kbd></button>
+      <a class="nav-contact" href="mailto:2362589239@bupt.edu.cn">Email ↗</a>
+      <button class="nav-toggle" type="button" aria-label="Open navigation" aria-expanded="false" data-nav-toggle><span></span><span></span></button>
+    </nav>
+  </header>
   <main id="main" class="subpage-main">
-    <section class="subpage-hero" aria-labelledby="page-title"><div class="shell"><div class="subpage-kicker reveal"><span>Research output · sample data</span><span>Searchable · Filterable · Citable</span></div><h1 id="page-title" class="subpage-title reveal">Publications<br><em>library.</em></h1><div class="subpage-intro reveal"><p>The library reads structured metadata from <code>assets/data/research.json</code>. Replace the sample entries and the filters, search results and BibTeX actions update automatically.</p><div class="subpage-route"><a href="#library">Browse all ↓</a><a href="https://scholar.google.com/" target="_blank" rel="noreferrer">Google Scholar ↗</a><a href="/projects/">Projects ↗</a></div></div></div></section>
-    <section class="publication-library" id="library" aria-labelledby="library-title"><div class="shell"><div class="library-toolbar" aria-label="Publication filters"><label class="publication-search"><span>⌕</span><input data-publication-search type="search" placeholder="Search title, author, venue or topic…" autocomplete="off"><span class="visually-hidden">Search publications</span></label><div class="publication-filters"><button class="filter-chip active" data-publication-filter="all" type="button" aria-pressed="true">All</button><button class="filter-chip" data-publication-filter="2026" type="button" aria-pressed="false">2026</button><button class="filter-chip" data-publication-filter="2025" type="button" aria-pressed="false">2025</button><button class="filter-chip" data-publication-filter="2024" type="button" aria-pressed="false">2024</button><button class="filter-chip" data-publication-filter="journal" type="button" aria-pressed="false">Journals</button><button class="filter-chip" data-publication-filter="conference" type="button" aria-pressed="false">Conferences</button><button class="filter-chip" data-publication-filter="preprint" type="button" aria-pressed="false">Preprints</button></div></div><div class="library-meta"><div><p class="eyebrow"><span></span>Complete record</p><p id="library-title">The included entries are fictional examples. Replace every title, author, venue, link and BibTeX record before publishing.</p></div><span class="result-count" data-result-count aria-live="polite">Loading publications…</span></div><div class="publication-results" data-publication-results aria-live="polite"></div><div class="publication-empty" data-publication-empty>No publications match this search.</div><noscript><div class="publication-empty show">JavaScript is required for search and filtering.</div></noscript><div class="library-note"><p>BibTeX entries are provided for convenient citation. Verify final volume, issue and page information against the publisher record.</p><p>The homepage may show a curated selection; this library can remain the complete structured source.</p></div></div></section>
-    <section class="related-strip" aria-labelledby="next-title"><div class="shell"><div class="related-strip-header"><div><p class="eyebrow"><span></span>Continue exploring</p><h2 id="next-title">Research in context.</h2></div><a class="text-link" href="/">Return home</a></div><div class="related-grid"><a class="related-card" href="/research/"><span>Interactive map</span><h3>Research Atlas</h3><p>See how topics, papers and datasets connect.</p></a><a class="related-card" href="/projects/"><span>Research artifacts</span><h3>Projects</h3><p>Explore datasets, methods and visual maps.</p></a><a class="related-card" href="/explorer/"><span>Visual experiment</span><h3>Interactive Explorer</h3><p>Move through four responsive sensing modes.</p></a></div></div></section>
+    <section class="subpage-hero" aria-labelledby="page-title">
+      <div class="shell">
+        <div class="subpage-kicker reveal">
+          <span data-i18n-en="Peer-reviewed &amp; Preprints" data-i18n-zh="同行评审与预印本论文">Peer-reviewed &amp; Preprints</span>
+          <span data-i18n-en="Searchable · Filterable · BibTeX" data-i18n-zh="支持检索 · 筛选 · 一键 BibTeX">Searchable · Filterable · BibTeX</span>
+        </div>
+        <h1 id="page-title" class="subpage-title reveal" data-i18n-en="Publications<br><em>library.</em>" data-i18n-zh="发表论文<br><em>学术文库。</em>">Publications<br><em>library.</em></h1>
+        <div class="subpage-intro reveal">
+          <p data-i18n-en="Explore peer-reviewed workshop oral presentations, poster awards, and preprints in generative vision, trajectory alignment, and synthetic data engines." data-i18n-zh="浏览在生成式视觉、策略轨迹对齐与合成数据自演化引擎领域的学术论文、KDD Workshop Oral 报告与在审成果。">Explore peer-reviewed workshop oral presentations, poster awards, and preprints in generative vision, trajectory alignment, and synthetic data engines.</p>
+          <div class="subpage-route">
+            <a href="#library" data-i18n-en="Browse all ↓" data-i18n-zh="浏览列表 ↓">Browse all ↓</a>
+            <a href="https://arxiv.org/abs/2605.01789" target="_blank" rel="noreferrer">arXiv:2605.01789 ↗</a>
+            <a href="/projects/dataevolver.html" data-i18n-en="DataEvolver Story ↗" data-i18n-zh="DataEvolver 深度解读 ↗">DataEvolver Story ↗</a>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="publication-library" id="library" aria-labelledby="library-title">
+      <div class="shell">
+        <div class="library-toolbar" aria-label="Publication filters">
+          <label class="publication-search">
+            <span>⌕</span>
+            <input data-publication-search data-i18n-placeholder-en="Search title, author, venue or topic…" data-i18n-placeholder-zh="检索论文题目、作者、会议或关键词…" type="search" placeholder="Search title, author, venue or topic…" autocomplete="off">
+            <span class="visually-hidden">Search publications</span>
+          </label>
+          <div class="publication-filters">
+            <button class="filter-chip active" data-publication-filter="all" type="button" aria-pressed="true" data-i18n-en="All" data-i18n-zh="全部">All</button>
+            <button class="filter-chip" data-publication-filter="2026" type="button" aria-pressed="false">2026</button>
+            <button class="filter-chip" data-publication-filter="conference" type="button" aria-pressed="false" data-i18n-en="Conferences" data-i18n-zh="会议/Workshop">Conferences</button>
+          </div>
+        </div>
+        <div class="library-meta">
+          <div>
+            <p class="eyebrow"><span></span><span data-i18n-en="Academic Record" data-i18n-zh="完整学术档案">Academic Record</span></p>
+            <p id="library-title" data-i18n-en="All papers are strictly aligned with authoritative LaTeX manuscripts, arXiv submissions, and project repositories." data-i18n-zh="所有论文信息均严格对照 LaTeX 源稿、arXiv 正式 PDF 与公开开源仓库核对。">All papers are strictly aligned with authoritative LaTeX manuscripts, arXiv submissions, and project repositories.</p>
+          </div>
+          <span class="result-count" data-result-count aria-live="polite">Loading publications…</span>
+        </div>
+        <div class="publication-results" data-publication-results aria-live="polite"></div>
+        <div class="publication-empty" data-publication-empty data-i18n-en="No publications match this search." data-i18n-zh="没有找到匹配的论文。">No publications match this search.</div>
+        <div class="library-note">
+          <p data-i18n-en="BibTeX entries are provided for convenient citation copying. Click the BibTeX button on any entry to copy." data-i18n-zh="点击任意论文条目旁的 BibTeX 按钮即可一键复制引用代码。">BibTeX entries are provided for convenient citation copying. Click the BibTeX button on any entry to copy.</p>
+        </div>
+      </div>
+    </section>
   </main>
-<footer class="site-footer shell"><a class="template-origin" href="https://github.com/zhuqinfeng1999/interactive-academic-portfolio" target="_blank" rel="noreferrer" aria-label="View the Spatialfolio template on GitHub"><span class="template-origin-icon" aria-hidden="true"></span><span class="template-origin-copy"><span class="template-origin-kicker">Template provenance</span><strong>Built with Spatialfolio</strong><span class="template-origin-detail">Academic portfolio template by Qinfeng Zhu</span></span><span class="template-origin-arrow" aria-hidden="true">↗</span></a><div class="footer-links"><a href="mailto:hello@example.com">Email ↗</a><a href="https://www.linkedin.com/">LinkedIn ↗</a><a href="https://github.com/yourusername">GitHub ↗</a><a href="https://orcid.org/">ORCID ↗</a></div><div class="footer-meta"><span>© <span data-year>2026</span> Your Name</span><a href="#main">Back to top ↑</a></div></footer>
-  <script src="/assets/js/cosmic.js?v=1" defer></script><script src="/assets/js/publications.js?v=1" defer></script>
+  <footer class="site-footer shell">
+    <a class="template-origin" href="https://github.com/zhuqinfeng1999/interactive-academic-portfolio" target="_blank" rel="noreferrer" aria-label="View the Spatialfolio template on GitHub">
+      <span class="template-origin-icon" aria-hidden="true"></span>
+      <span class="template-origin-copy">
+        <span class="template-origin-kicker">Template provenance</span>
+        <strong>Built with Spatialfolio</strong>
+        <span class="template-origin-detail">Academic portfolio template by Qinfeng Zhu</span>
+      </span>
+      <span class="template-origin-arrow" aria-hidden="true">↗</span>
+    </a>
+    <div class="footer-links">
+      <a href="mailto:2362589239@bupt.edu.cn">Email ↗</a>
+      <a href="https://arxiv.org/abs/2605.01789" target="_blank" rel="noreferrer">arXiv ↗</a>
+      <a href="https://github.com/Kamisato520" target="_blank" rel="noreferrer">GitHub ↗</a>
+    </div>
+    <div class="footer-meta">
+      <span>© <span data-year>2026</span> Qisong Zhang (张启松)</span>
+      <a href="#main" data-i18n-en="Back to top ↑" data-i18n-zh="返回顶部 ↑">Back to top ↑</a>
+    </div>
+  </footer>
+  <script src="/assets/js/cosmic.js?v=1" defer></script>
+  <script src="/assets/js/publications.js?v=1" defer></script>
 </body>
 </html>

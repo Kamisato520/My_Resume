@@ -1,0 +1,246 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#06080c">
+  <meta name="description" content="DataEvolver Story: Goal-Driven Synthetic Visual Data Construction via Loop Agents. AIDataSci 2026 KDD Workshop Oral & BAAI Poster.">
+  <title>DataEvolver Project Story — Qisong Zhang (张启松)</title>
+  <link rel="canonical" href="https://kamisato520.github.io/projects/dataevolver.html">
+  <link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@300;400;500&family=Instrument+Serif:ital@0;1&family=Manrope:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/css/cosmic.css?v=1">
+  <link rel="stylesheet" href="/assets/css/subpages.css?v=1">
+  <script src="/assets/js/i18n.js?v=1"></script>
+  <style>
+    .story-hero-image {
+      margin: 40px 0;
+      border: 1px solid var(--line-strong);
+      border-radius: 20px;
+      overflow: hidden;
+      box-shadow: 0 20px 60px rgba(0,0,0,0.5);
+    }
+    .story-section {
+      padding: 60px 0;
+      border-top: 1px solid var(--line);
+    }
+    .metrics-table-wrap {
+      overflow-x: auto;
+      margin: 24px 0;
+    }
+    .metrics-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-family: var(--mono);
+      font-size: 13px;
+    }
+    .metrics-table th, .metrics-table td {
+      padding: 12px 18px;
+      border: 1px solid var(--line-strong);
+      text-align: center;
+    }
+    .metrics-table th {
+      background: rgba(156,231,239,0.1);
+      color: var(--cyan);
+    }
+    .metrics-table tr:nth-child(even) {
+      background: rgba(255,255,255,0.02);
+    }
+    .evidence-box {
+      padding: 24px;
+      border: 1px solid rgba(245,158,11,0.3);
+      border-radius: 16px;
+      background: rgba(245,158,11,0.06);
+      color: #fcd34d;
+      font-size: 13px;
+      line-height: 1.6;
+      margin: 32px 0;
+    }
+    .cert-img {
+      max-width: 480px;
+      border-radius: 16px;
+      border: 1px solid var(--line-strong);
+      margin-top: 16px;
+    }
+    .doc-link-button {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 10px 16px;
+      border: 1px solid var(--line-strong);
+      border-radius: 99px;
+      color: var(--cyan);
+      font-family: var(--mono);
+      font-size: 11px;
+      margin-right: 10px;
+      margin-bottom: 10px;
+      transition: all 0.25s ease;
+    }
+    .doc-link-button:hover {
+      background: rgba(156,231,239,0.15);
+      border-color: var(--cyan);
+    }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main" data-i18n-en="Skip to content" data-i18n-zh="跳转至主要内容">Skip to content</a>
+  <div class="page-progress"><i data-page-progress></i></div>
+  <div class="noise"></div>
+
+  <header class="site-header" data-header>
+    <nav class="nav-pill" aria-label="Primary navigation">
+      <a class="monogram" href="/" aria-label="Qisong Zhang — home"><span>QZ</span></a>
+      <span class="nav-divider"></span>
+      <div class="nav-links" data-nav-links>
+        <a href="/" data-i18n-en="Home" data-i18n-zh="首页">Home</a>
+        <a href="/research/" data-i18n-en="Research Atlas" data-i18n-zh="研究地图">Research Atlas</a>
+        <a href="/publications/" data-i18n-en="Publications" data-i18n-zh="发表论文">Publications</a>
+        <a class="active" href="/projects/" data-i18n-en="Projects" data-i18n-zh="项目大厅">Projects</a>
+        <a href="/explorer/" data-i18n-en="Explorer" data-i18n-zh="3D 探针">Explorer</a>
+      </div>
+      <span class="nav-divider nav-divider-end"></span>
+      <div class="lang-switch-container"></div>
+      <button class="command-trigger" data-command-trigger type="button" aria-label="Open site search"><span>Search</span><kbd>⌘K</kbd></button>
+      <a class="nav-contact" href="mailto:2362589239@bupt.edu.cn">Email ↗</a>
+      <button class="nav-toggle" type="button" aria-label="Open navigation" aria-expanded="false" data-nav-toggle><span></span><span></span></button>
+    </nav>
+  </header>
+
+  <main id="main" class="subpage-main">
+    <section class="subpage-hero" aria-labelledby="page-title">
+      <div class="shell">
+        <div class="subpage-kicker reveal">
+          <span data-i18n-en="Project Deep Dive · First Author (Equal)" data-i18n-zh="深度解读 · 第一作者（共同一作）">Project Deep Dive · First Author (Equal)</span>
+          <span data-i18n-en="AIDataSci 2026 Oral &amp; BAAI Poster" data-i18n-zh="KDD Workshop Oral &amp; BAAI 海报展示">AIDataSci 2026 Oral &amp; BAAI Poster</span>
+        </div>
+        <h1 id="page-title" class="subpage-title reveal" data-i18n-en="Data<em>Evolver</em>" data-i18n-zh="Data<em>Evolver</em>">Data<em>Evolver</em></h1>
+        <div class="subpage-intro reveal">
+          <p data-i18n-en="Let Your Data Build and Improve Itself via Goal-Driven Loop Agents (arXiv:2605.01789). A closed-loop visual data engine combining VLM/CV review gates, 24 bounded action space, and downstream feedback loops." data-i18n-zh="让数据通过目标驱动智能体实现自主构建与自我演化 (arXiv:2605.01789)。结合 VLM/CV 评审门控、24 有界动作空间与下游客观评价反馈循环的闭环视觉数据引擎。">Let Your Data Build and Improve Itself via Goal-Driven Loop Agents (arXiv:2605.01789). A closed-loop visual data engine combining VLM/CV review gates, 24 bounded action space, and downstream feedback loops.</p>
+          <div class="subpage-route">
+            <a href="https://arxiv.org/abs/2605.01789" target="_blank" rel="noreferrer">arXiv Paper ↗</a>
+            <a href="https://github.com/PRIS-CV/DataEvolver" target="_blank" rel="noreferrer">GitHub Repo ↗</a>
+            <a href="https://pris-cv.github.io/DataEvolver/" target="_blank" rel="noreferrer">Project Page ↗</a>
+            <a href="https://openreview.net/forum?id=8ppusILCIH" target="_blank" rel="noreferrer">OpenReview ↗</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="shell">
+      <div class="story-hero-image reveal">
+        <img src="/assets/images/project_showcase.png" alt="DataEvolver project showcase diagram" loading="lazy">
+      </div>
+
+      <div class="story-section reveal">
+        <h2 data-i18n-en="Project PDF Material Downloads" data-i18n-zh="项目高清 PDF 素材下载">Project PDF Material Downloads</h2>
+        <div style="margin-top: 16px;">
+          <a class="doc-link-button" href="/assets/docs/method_overview.pdf" target="_blank">📄 <span data-i18n-en="Methodology Overview (PDF)" data-i18n-zh="论文方法全景图 (PDF)">Methodology Overview (PDF)</span></a>
+          <a class="doc-link-button" href="/assets/docs/rotation_downstream_comparison.pdf" target="_blank">📊 <span data-i18n-en="Rotation Downstream Qualitative Results (PDF)" data-i18n-zh="旋转编辑下游对比 (PDF)">Rotation Downstream Qualitative Results (PDF)</span></a>
+          <a class="doc-link-button" href="/assets/docs/self_evolution_summary.pdf" target="_blank">🔄 <span data-i18n-en="Self-Evolution Trace Summary (PDF)" data-i18n-zh="数据自演化过程图 (PDF)">Self-Evolution Trace Summary (PDF)</span></a>
+        </div>
+      </div>
+
+      <div class="story-section reveal">
+        <h2 data-i18n-en="My Contributions &amp; Role" data-i18n-zh="我的核心贡献与职责">My Contributions &amp; Role</h2>
+        <p data-i18n-en="I led the core design and engineering implementation of the staged visual data pipeline, VLM/CV review gates, 24 bounded action space, inner &amp; outer feedback loops, and downstream LoRA probe evaluation protocols. I also led the paper, open-source repository, and project page." data-i18n-zh="我主导了 DataEvolver 的核心方案与工程实现，包括多阶段视觉数据流水线、VLM/CV 评审门控、24 有界动作空间、内/外反馈双循环及下游客观 LoRA Probe 评测协议设计。同时主导了论文编写、开源仓库与项目主页的建设。">I led the core design and engineering implementation of the staged visual data pipeline, VLM/CV review gates, 24 bounded action space, inner &amp; outer feedback loops, and downstream LoRA probe evaluation protocols. I also led the paper, open-source repository, and project page.</p>
+      </div>
+
+      <div class="story-section reveal">
+        <h2 data-i18n-en="Selected Quantitative Results (SpatialEdit-Bench)" data-i18n-zh="代表性量化实验结果 (SpatialEdit 488 Pairs)">Selected Quantitative Results (SpatialEdit-Bench)</h2>
+        <p data-i18n-en="Tested under a fixed Qwen-Edit LoRA probe protocol (rank 32, lr 1e-4, 30 epochs) on 488 SpatialEdit evaluation pairs:" data-i18n-zh="在固定 Qwen-Edit LoRA Probe 评测协议下（rank 32, 学习率 1e-4, 30 epochs），在 488 对 SpatialEdit 测试样本上的对比效果：">Tested under a fixed Qwen-Edit LoRA probe protocol (rank 32, lr 1e-4, 30 epochs) on 488 SpatialEdit evaluation pairs:</p>
+        
+        <div class="metrics-table-wrap">
+          <table class="metrics-table">
+            <thead>
+              <tr>
+                <th>Method / Stage</th>
+                <th>PSNR (dB) ↑</th>
+                <th>SSIM ↑</th>
+                <th>LPIPS ↓</th>
+                <th>CLIP-I ↑</th>
+                <th>DINO ↑</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Public LoRA</td>
+                <td>15.76</td>
+                <td>-</td>
+                <td>-</td>
+                <td>0.8900</td>
+                <td>0.8444</td>
+              </tr>
+              <tr>
+                <td>Ours-Base (245 pairs)</td>
+                <td>14.97</td>
+                <td>0.7022</td>
+                <td>0.2981</td>
+                <td>0.9234</td>
+                <td>0.8596</td>
+              </tr>
+              <tr>
+                <td>Ours+Feedback (305 pairs)</td>
+                <td>16.12</td>
+                <td>0.7258</td>
+                <td>0.2644</td>
+                <td>0.9412</td>
+                <td>0.8785</td>
+              </tr>
+              <tr style="font-weight: bold; color: var(--cyan);">
+                <td>Ours+DualGate (325 pairs)</td>
+                <td>16.79</td>
+                <td>0.7395</td>
+                <td>0.2478</td>
+                <td>0.9525</td>
+                <td>0.8918</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <p data-i18n-en="Key Improvement: Compared to Public LoRA, Ours+DualGate improved PSNR by <strong>+1.03 dB</strong>, CLIP-I by <strong>+0.0625</strong>, and DINO by <strong>+0.0474</strong>." data-i18n-zh="核心结论：相对 Public LoRA，Ours+DualGate 达到 PSNR 提升 <strong>+1.03 dB</strong>，CLIP-I 提升 <strong>+0.0625</strong>，DINO 提升 <strong>+0.0474</strong>。">Key Improvement: Compared to Public LoRA, Ours+DualGate improved PSNR by <strong>+1.03 dB</strong>, CLIP-I by <strong>+0.0625</strong>, and DINO by <strong>+0.0474</strong>.</p>
+      </div>
+
+      <div class="story-section reveal">
+        <h2 data-i18n-en="Recognition &amp; Certificates" data-i18n-zh="荣誉与公开认可">Recognition &amp; Certificates</h2>
+        <ul>
+          <li><strong>Oral Presentation</strong> — AIDataSci 2026, KDD 2026 Workshop</li>
+          <li><strong>Poster Presentation</strong> — 2026 BAAI Conference Agent for Science Competition</li>
+        </ul>
+        <div>
+          <img class="cert-img" src="/assets/images/baai_poster_certificate.jpg" alt="BAAI Agent for Science Competition Certificate" loading="lazy">
+        </div>
+      </div>
+
+      <div class="evidence-box reveal">
+        <strong data-i18n-en="Evidence Boundary Notice" data-i18n-zh="证据边界说明">Evidence Boundary Notice</strong>
+        <p data-i18n-en="The quantitative claims cover image-level object rotation. The SeeThrough3D and 3D layout cases establish data contract compatibility and batch rendering feasibility, not full training reproductions of cited papers." data-i18n-zh="论文量化结果集中在图像级物体旋转。SeeThrough3D 与多论文 3D Layout 案例属于数据合同兼容性与渲染批次可行性验证，不表示对引用论文的全套训练复现。本成果不标注未公开核实证据的奖项。">The quantitative claims cover image-level object rotation. The SeeThrough3D and 3D layout cases establish data contract compatibility and batch rendering feasibility, not full training reproductions of cited papers.</p>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer shell">
+    <a class="template-origin" href="https://github.com/zhuqinfeng1999/interactive-academic-portfolio" target="_blank" rel="noreferrer" aria-label="View the Spatialfolio template on GitHub">
+      <span class="template-origin-icon" aria-hidden="true"></span>
+      <span class="template-origin-copy">
+        <span class="template-origin-kicker">Template provenance</span>
+        <strong>Built with Spatialfolio</strong>
+        <span class="template-origin-detail">Academic portfolio template by Qinfeng Zhu</span>
+      </span>
+      <span class="template-origin-arrow" aria-hidden="true">↗</span>
+    </a>
+    <div class="footer-links">
+      <a href="mailto:2362589239@bupt.edu.cn">Email ↗</a>
+      <a href="https://arxiv.org/abs/2605.01789" target="_blank" rel="noreferrer">arXiv ↗</a>
+      <a href="https://github.com/PRIS-CV/DataEvolver" target="_blank" rel="noreferrer">GitHub ↗</a>
+    </div>
+    <div class="footer-meta">
+      <span>© <span data-year>2026</span> Qisong Zhang (张启松)</span>
+      <a href="#main" data-i18n-en="Back to top ↑" data-i18n-zh="返回顶部 ↑">Back to top ↑</a>
+    </div>
+  </footer>
+  <script src="/assets/js/cosmic.js?v=1" defer></script>
+</body>
+</html>

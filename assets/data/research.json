@@ -1,236 +1,316 @@
 {
   "person": {
-    "name": "Your Name",
-    "email": "hello@example.com",
-    "role": "Researcher",
-    "location": "Your City",
-    "affiliations": ["Your University"]
+    "name_en": "Qisong Zhang",
+    "name_zh": "张启松",
+    "email": "2362589239@bupt.edu.cn",
+    "role_en": "CV / AIGC Researcher",
+    "role_zh": "CV / AIGC 研究员",
+    "location_en": "Beijing, China",
+    "location_zh": "中国 · 北京",
+    "affiliations_en": [
+      "Beijing University of Posts and Telecommunications (BUPT)",
+      "Institute of Artificial Intelligence (TeleAI), China Telecom"
+    ],
+    "affiliations_zh": [
+      "北京邮电大学 (BUPT)",
+      "中国电信人工智能研究院 (TeleAI)"
+    ],
+    "bio_en": "Incoming M.S. student at BUPT jointly trained with TeleAI. Focusing on On-Policy Distillation (OPD) for image and video generation models, controllable world generation, and goal-driven synthetic data engines.",
+    "bio_zh": "北京邮电大学 - 中国电信 TeleAI 卓越工程师计划待入学硕士研究生。研究方向聚焦于图像与视频生成模型的 On-Policy 蒸馏 (OPD)、可控视觉世界模型以及目标驱动的合成数据闭环演化引擎。",
+    "github": "https://github.com/Kamisato520",
+    "arxiv": "https://arxiv.org/abs/2605.01789",
+    "avatar": "/assets/images/avatar.jpg"
   },
   "domains": [
     {
-      "id": "earth-observation",
+      "id": "opd-distillation",
       "number": "01",
-      "title": "Earth Observation",
-      "kicker": "Planetary context",
-      "description": "Learning reliable representations from satellite, aerial and environmental measurements.",
-      "image": "/assets/images/directions/earth-observation.svg",
-      "position": { "x": 18, "y": 25 },
-      "publicationIds": ["multimodal-foundation", "data-centric", "benchmark"]
-    },
-    {
-      "id": "spatial-intelligence",
-      "number": "02",
-      "title": "Spatial Intelligence",
-      "kicker": "Geometry and action",
-      "description": "Reasoning across 3D structure, motion and interaction in complex environments.",
+      "title_en": "On-Policy Distillation (OPD)",
+      "title_zh": "On-Policy 蒸馏 (OPD)",
+      "kicker_en": "Generative Policy",
+      "kicker_zh": "生成策略对齐",
+      "description_en": "Aligning student generative models on their own sampled trajectories to improve generation quality, speed, and policy consistency.",
+      "description_zh": "对齐生成模型学徒在自采样轨迹上的行为，显著提升图像与视频生成的质量、推理速度和策略一致性。",
       "image": "/assets/images/directions/spatial-intelligence.svg",
-      "position": { "x": 79, "y": 23 },
-      "publicationIds": ["world-models", "sphere-native", "benchmark"]
+      "publicationIds": ["traj-mcpo", "dataevolver"]
     },
     {
-      "id": "spherical-perception",
-      "number": "03",
-      "title": "Spherical Perception",
-      "kicker": "Intrinsic geometry",
-      "description": "Respecting non-Euclidean observation spaces in panoramic and global modeling.",
+      "id": "world-generation",
+      "number": "02",
+      "title_en": "World Generation Models",
+      "title_zh": "可控视觉世界生成模型",
+      "kicker_en": "Controllable Dynamics",
+      "kicker_zh": "可控场景动态",
+      "description_en": "Generative world modeling for images and videos with controllable dynamics, 3D spatial-temporal consistency, and environment rendering.",
+      "description_zh": "构建具备可控物理与几何动态、三维时空一致性的图像与视频世界模型，服务于具身仿真与可控视觉交互。",
       "image": "/assets/images/directions/spherical-perception.svg",
-      "position": { "x": 51, "y": 10 },
-      "publicationIds": ["sphere-native", "world-models"]
+      "publicationIds": ["dataevolver"]
     },
     {
-      "id": "multimodal-learning",
-      "number": "04",
-      "title": "Multimodal Learning",
-      "kicker": "Sensor synergy",
-      "description": "Fusing complementary signals while preserving the structure unique to each modality.",
-      "image": "/assets/images/directions/multimodal-learning.svg",
-      "position": { "x": 17, "y": 73 },
-      "publicationIds": ["multimodal-foundation", "world-models", "medical-ai"]
-    },
-    {
-      "id": "dense-prediction",
-      "number": "05",
-      "title": "Dense Prediction",
-      "kicker": "Structured outputs",
-      "description": "Turning pixels, voxels and points into useful semantic explanations.",
-      "image": "/assets/images/directions/dense-prediction.svg",
-      "position": { "x": 50, "y": 51 },
-      "publicationIds": ["medical-ai", "sphere-native", "uncertainty"]
-    },
-    {
-      "id": "robust-learning",
-      "number": "06",
-      "title": "Robust Learning",
-      "kicker": "Beyond the benchmark",
-      "description": "Building models that remain useful under distribution shift, scarcity and noise.",
+      "id": "synthetic-data-engine",
+      "number": "03",
+      "title_en": "Synthetic Data Engines",
+      "title_zh": "合成数据自演化引擎",
+      "kicker_en": "Data-Centric AI",
+      "kicker_zh": "以数据为中心",
+      "description_en": "Replacing manual 3D tuning with VLM/CV review gates, 24 bounded action spaces, and downstream evaluation loops.",
+      "description_zh": "以 VLM/CV 评审门控、24 有界动作空间与下游评测反馈循环替代人工微调，实现可自演化与可核查的视觉数据构建。",
       "image": "/assets/images/directions/robust-learning.svg",
-      "position": { "x": 80, "y": 72 },
-      "publicationIds": ["data-centric", "uncertainty", "benchmark"]
+      "publicationIds": ["dataevolver"]
     },
     {
-      "id": "scientific-ai",
-      "number": "07",
-      "title": "Scientific AI",
-      "kicker": "Discovery systems",
-      "description": "Connecting machine learning with interpretable structure, symmetry and scientific priors.",
-      "image": "/assets/images/directions/scientific-ai.svg",
-      "position": { "x": 51, "y": 88 },
-      "publicationIds": ["scientific-discovery", "efficient-learning", "multimodal-foundation"]
+      "id": "multimodal-agents",
+      "number": "04",
+      "title_en": "Multimodal UI & Action Agents",
+      "title_zh": "多模态 UI 与长序列 Agent",
+      "kicker_en": "Autonomous Agent",
+      "kicker_zh": "自主智能体",
+      "description_en": "Manager/Operator architectures equipped with persistent Tips and Shortcuts memory for complex mobile automation.",
+      "description_zh": "基于 Manager/Operator 架构与 Tips/Shortcuts 长期记忆库，显著提升多模态 Agent 在移动端复杂交互上的完成率。",
+      "image": "/assets/images/directions/multimodal-learning.svg",
+      "publicationIds": ["dataevolver"]
     }
+
   ],
   "publications": [
     {
-      "id": "world-models",
+      "id": "dataevolver",
       "year": 2026,
-      "venue": "Example Journal",
-      "venueShort": "EXAMPLE J.",
-      "type": "Journal",
-      "title": "Learning Structured World Models from Sparse Multimodal Observations",
-      "authors": [{"name":"Your Name","self":true},{"name":"Collaborator A"},{"name":"Collaborator B"}],
-      "note": "Lead author",
+      "venue_en": "AIDataSci 2026, KDD 2026 Workshop (Oral) / arXiv:2605.01789",
+      "venue_zh": "AIDataSci 2026, KDD 2026 Workshop (Oral 报告) / arXiv:2605.01789",
+      "venueShort": "KDD Wksp Oral",
+      "type": "Conference",
+      "status_en": "Oral Presentation & BAAI Poster",
+      "status_zh": "Oral 报告 & BAAI 海报展示",
+      "title": "DataEvolver: Let Your Data Build and Improve Itself via Goal-Driven Loop Agents",
+      "authors": [
+        {"name": "Qisong Zhang", "self": true, "note": "Equal contribution"},
+        {"name": "Wenzhuo Wu", "note": "Equal contribution"},
+        {"name": "Zhuangzhuang Jia"},
+        {"name": "Yunhao Yang"},
+        {"name": "Shuo Zhang"},
+        {"name": "Huayu Zhang"},
+        {"name": "Xianghao Zang"},
+        {"name": "Zhixiang He"},
+        {"name": "Zhongjiang He"},
+        {"name": "Kongming Liang"},
+        {"name": "Zhanyu Ma"}
+      ],
       "featuredRank": 1,
-      "image": "/assets/images/publications/world-models.svg",
-      "imageAlt": "A world model predicting multiple agent futures",
-      "summary": "An example featured publication showing how to combine a strong visual, a concise contribution statement and project links.",
-      "keywords": ["World models", "Multimodal learning", "Spatial intelligence"],
-      "links": {"Project":"/projects/featured-project/","Code":"https://github.com/yourusername/your-project"},
-      "bibtex": "@article{yourname2026worldmodels,\n  title={Learning Structured World Models from Sparse Multimodal Observations},\n  author={Name, Your and Collaborator, A and Collaborator, B},\n  journal={Example Journal},\n  year={2026}\n}"
+      "image": "/assets/images/project_showcase.png",
+      "summary_en": "First author (equal contribution) & Core R&D. Designed a closed-loop visual data engine with VLM/CV review, 24 bounded actions, and inner/outer feedback loops. Ours+DualGate improved SpatialEdit PSNR by +1.03 dB over Public LoRA.",
+      "summary_zh": "第一作者（共同一作）及核心研发。设计包含 VLM/CV 评审门控与 24 有界动作空间的闭环数据演化引擎，通过内外双循环将下游客观指标 PSNR 相比 Public LoRA 提升 1.03 dB。",
+      "keywords": ["Synthetic Data Engine", "VLM-as-Judge", "Loop Agents", "3D Rendering", "LoRA Probe"],
+      "links": {
+        "Paper": "https://arxiv.org/abs/2605.01789",
+        "Code": "https://github.com/PRIS-CV/DataEvolver",
+        "Project Page": "https://pris-cv.github.io/DataEvolver/",
+        "OpenReview": "https://openreview.net/forum?id=8ppusILCIH",
+        "Method PDF": "/assets/docs/method_overview.pdf",
+        "Story Page": "/projects/dataevolver.html"
+      },
+      "bibtex": "@article{zhang2026dataevolver,\n  title={DataEvolver: Let Your Data Build and Improve Itself via Goal-Driven Loop Agents},\n  author={Zhang, Qisong and Wu, Wenzhuo and Jia, Zhuangzhuang and Yang, Yunhao and Zhang, Shuo and Zhang, Huayu and Zang, Xianghao and He, Zhixiang and He, Zhongjiang and Liang, Kongming and Ma, Zhanyu},\n  journal={arXiv preprint arXiv:2605.01789},\n  year={2026}\n}"
     },
     {
-      "id": "sphere-native",
+      "id": "traj-mcpo",
       "year": 2026,
-      "venue": "Example Conference",
-      "venueShort": "EXAMPLE CONF.",
+      "venue_en": "Under Review, ACM MM 2026",
+      "venue_zh": "在审, ACM MM 2026",
+      "venueShort": "ACM MM Under Review",
       "type": "Conference",
-      "status": "Oral",
-      "title": "Sphere-Native Representation Learning for Panoramic Perception",
-      "authors": [{"name":"Your Name","self":true},{"name":"Collaborator C"}],
+      "status_en": "Under Review",
+      "status_zh": "在审",
+      "title": "Traj-MCPO: Trajectory-wise Marginal Consistent Policy Optimization",
+      "authors": [
+        {"name": "Shuo Zhang"},
+        {"name": "Qisong Zhang", "self": true},
+        {"name": "Huayu Zhang"},
+        {"name": "LanXiang Zhou"},
+        {"name": "Xianghao Zang"},
+        {"name": "Zhongjiang He"},
+        {"name": "Zhixiang He"},
+        {"name": "Chi Zhang"},
+        {"name": "Tianwei Cao"},
+        {"name": "Kongming Liang"},
+        {"name": "Zhanyu Ma"}
+      ],
       "featuredRank": 2,
-      "image": "/assets/images/publications/sphere-native.svg",
-      "imageAlt": "A sphere-native representation with geometric paths",
-      "summary": "An example paper about respecting intrinsic geometry in panoramic observation spaces.",
-      "keywords": ["Panoramic vision", "Geometry", "Representation learning"],
-      "links": {"Project":"/publications/"},
-      "bibtex": "@inproceedings{yourname2026sphere,\n  title={Sphere-Native Representation Learning for Panoramic Perception},\n  author={Name, Your and Collaborator, C},\n  booktitle={Example Conference},\n  year={2026}\n}"
-    },
-    {
-      "id": "medical-ai",
-      "year": 2025,
-      "venue": "Medical Imaging Journal",
-      "venueShort": "MED. IMAGING",
-      "type": "Journal",
-      "title": "Uncertainty-Aware Volumetric Segmentation with Sparse Supervision",
-      "authors": [{"name":"Collaborator D"},{"name":"Your Name","self":true},{"name":"Collaborator E"}],
-      "featuredRank": 3,
-      "image": "/assets/images/publications/medical-ai.svg",
-      "imageAlt": "Volumetric medical segmentation with uncertainty contours",
-      "summary": "An example medical-imaging project that demonstrates how the same visual system can serve a different research field.",
-      "keywords": ["Medical imaging", "Segmentation", "Uncertainty"],
-      "links": {"Project":"/projects/medical-ai/"},
-      "bibtex": "@article{collaborator2025medical,\n  title={Uncertainty-Aware Volumetric Segmentation with Sparse Supervision},\n  author={Collaborator, D and Name, Your and Collaborator, E},\n  journal={Medical Imaging Journal},\n  year={2025}\n}"
-    },
-    {
-      "id": "scientific-discovery",
-      "year": 2025,
-      "venue": "Under review",
-      "venueShort": "PREPRINT",
-      "type": "Preprint",
-      "status": "Under review",
-      "title": "Learning Symmetry-Aware Fields for Scientific Discovery",
-      "authors": [{"name":"Your Name","self":true},{"name":"Collaborator F"}],
-      "featuredRank": 4,
-      "image": "/assets/images/publications/scientific-ai.svg",
-      "imageAlt": "Neural predictions over a physical lattice",
-      "summary": "An example scientific-machine-learning paper built around symmetry-aware latent fields.",
-      "keywords": ["Scientific AI", "Symmetry", "Neural fields"],
-      "links": {"Project":"/publications/"},
-      "bibtex": "@article{yourname2025scientific,\n  title={Learning Symmetry-Aware Fields for Scientific Discovery},\n  author={Name, Your and Collaborator, F},\n  journal={Preprint},\n  year={2025}\n}"
-    },
-    {
-      "id": "multimodal-foundation",
-      "year": 2025,
-      "venue": "Transactions on Machine Learning",
-      "venueShort": "TML",
-      "type": "Journal",
-      "title": "A Multimodal Foundation Model for Heterogeneous Scientific Signals",
-      "authors": [{"name":"Your Name","self":true},{"name":"Research Team"}],
-      "featuredRank": 5,
-      "image": "/assets/images/publications/multimodal-foundation.svg",
-      "imageAlt": "Multiple scientific modalities connected to a shared latent space",
-      "summary": "An example foundation-model paper spanning heterogeneous sensors and scientific domains.",
-      "keywords": ["Foundation models", "Multimodal learning", "Scientific data"],
-      "links": {"Project":"/projects/"},
-      "bibtex": "@article{yourname2025foundation,\n  title={A Multimodal Foundation Model for Heterogeneous Scientific Signals},\n  author={Name, Your and Team, Research},\n  journal={Transactions on Machine Learning},\n  year={2025}\n}"
-    },
-    {
-      "id": "data-centric",
-      "year": 2024,
-      "venue": "Data-Centric AI Workshop",
-      "venueShort": "DCAI",
-      "type": "Conference",
-      "title": "Data Matters: Diagnosing Representation Failures under Distribution Shift",
-      "authors": [{"name":"Your Name","self":true},{"name":"Collaborator G"}],
-      "featuredRank": 6,
-      "image": "/assets/images/directions/robust-learning.svg",
-      "imageAlt": "Controlled transformations for robust learning",
-      "summary": "A compact example publication about data quality and distribution shift.",
-      "keywords": ["Data-centric AI", "Distribution shift", "Robustness"],
-      "links": {"Project":"/publications/"},
-      "bibtex": "@inproceedings{yourname2024datamatters,\n  title={Data Matters: Diagnosing Representation Failures under Distribution Shift},\n  author={Name, Your and Collaborator, G},\n  booktitle={Data-Centric AI Workshop},\n  year={2024}\n}"
-    },
-    {
-      "id": "efficient-learning",
-      "year": 2024,
-      "venue": "Efficient Learning Symposium",
-      "venueShort": "ELS",
-      "type": "Conference",
-      "title": "Efficient State-Space Models for High-Resolution Scientific Data",
-      "authors": [{"name":"Your Name","self":true},{"name":"Collaborator H"}],
-      "featuredRank": 7,
-      "image": "/assets/images/directions/scientific-ai.svg",
-      "imageAlt": "An efficient neural field architecture",
-      "summary": "A compact example publication focused on efficient long-range modeling.",
-      "keywords": ["State-space models", "Efficiency", "Scientific data"],
-      "links": {"Project":"/publications/"},
-      "bibtex": "@inproceedings{yourname2024efficient,\n  title={Efficient State-Space Models for High-Resolution Scientific Data},\n  author={Name, Your and Collaborator, H},\n  booktitle={Efficient Learning Symposium},\n  year={2024}\n}"
-    },
-    {
-      "id": "uncertainty",
-      "year": 2024,
-      "venue": "Open-World Learning Workshop",
-      "venueShort": "OWL",
-      "type": "Conference",
-      "title": "Calibrating Dense Predictions in Open-World Environments",
-      "authors": [{"name":"Your Name","self":true},{"name":"Collaborator I"}],
-      "summary": "An additional publication entry without a featured image.",
-      "keywords": ["Calibration", "Open world", "Dense prediction"],
-      "links": {"Project":"/publications/"},
-      "bibtex": "@inproceedings{yourname2024calibrating,\n  title={Calibrating Dense Predictions in Open-World Environments},\n  author={Name, Your and Collaborator, I},\n  booktitle={Open-World Learning Workshop},\n  year={2024}\n}"
-    },
-    {
-      "id": "benchmark",
-      "year": 2023,
-      "venue": "Dataset Track",
-      "venueShort": "DATASET",
-      "type": "Conference",
-      "title": "A Benchmark for Multimodal Reasoning under Sensor Failure",
-      "authors": [{"name":"Collaborator J"},{"name":"Your Name","self":true}],
-      "summary": "An example benchmark entry with a project-oriented link.",
-      "keywords": ["Benchmark", "Multimodal learning", "Sensor failure"],
-      "links": {"Project":"/projects/"},
-      "bibtex": "@inproceedings{collaborator2023benchmark,\n  title={A Benchmark for Multimodal Reasoning under Sensor Failure},\n  author={Collaborator, J and Name, Your},\n  booktitle={Dataset Track},\n  year={2023}\n}"
+      "image": "/assets/images/directions/dense-prediction.svg",
+      "summary_en": "Second author. Proposes trajectory-wise marginal consistent policy optimization for rectified-flow T2I alignment, using length-normalized trajectory likelihood ratios and clipping to resolve training-inference marginal mismatch.",
+      "summary_zh": "第二作者。针对 Rectified-Flow 文生图模型提出轨迹级边际一致性策略优化方法，利用长度归一化的轨迹似然比与轨迹剪切消除训练与推理之间的边际分布失配。",
+      "keywords": ["Rectified Flow", "RLHF", "T2I Alignment", "Policy Optimization", "Qwen-Image"],
+      "links": {
+        "Project": "/publications/"
+      },
+      "bibtex": "@article{zhang2026trajmcpo,\n  title={Traj-MCPO: Trajectory-wise Marginal Consistent Policy Optimization},\n  author={Zhang, Shuo and Zhang, Qisong and Zhang, Huayu and Zhou, LanXiang and Zang, Xianghao and He, Zhongjiang and He, Zhixiang and Zhang, Chi and Cao, Tianwei and Liang, Kongming and Ma, Zhanyu},\n  note={Under review at ACM MM 2026},\n  year={2026}\n}"
     }
   ],
   "projects": [
-    {"id":"atlasworld","title":"AtlasWorld","type":"Method","eyebrow":"Multimodal world model","year":2026,"description":"A visual project template for structured prediction across sensing, geometry and action.","image":"/assets/images/publications/world-models.svg","tags":["World models","3D perception","Demo"],"href":"/projects/featured-project/"},
-    {"id":"medfield","title":"MedField","type":"Dataset","eyebrow":"Volumetric medical AI","year":2025,"description":"A benchmark-style project template for medical segmentation and calibrated uncertainty.","image":"/assets/images/publications/medical-ai.svg","tags":["Medical imaging","Dataset","Segmentation"],"href":"/projects/medical-ai/"},
-    {"id":"spherekit","title":"SphereKit","type":"Method","eyebrow":"Geometry-aware perception","year":2026,"description":"A sample method card for spherical and panoramic representation learning.","image":"/assets/images/publications/sphere-native.svg","tags":["Geometry","Panoramic vision","Code"],"href":"/publications/"},
-    {"id":"scigraph","title":"SciGraph","type":"Research map","eyebrow":"Scientific discovery","year":2025,"description":"A sample research-map card connecting symmetry, fields and data-driven discovery.","image":"/assets/images/publications/scientific-ai.svg","tags":["Scientific AI","Research map"],"href":"/research/#scientific-ai"}
+    {
+      "id": "dataevolver-detail",
+      "title_en": "DataEvolver: Goal-Driven Synthetic Visual Data Engine",
+      "title_zh": "DataEvolver：目标驱动的闭环视觉数据自演化引擎",
+      "type": "Data Engine",
+      "eyebrow_en": "AIDataSci 2026 Oral / BAAI Poster",
+      "eyebrow_zh": "AIDataSci 2026 Oral 报告 / BAAI 海报展示",
+      "year": 2026,
+      "description_en": "VLM + Agent rendering loop with a 24-action space, inner quality gates, and an outer downstream feedback loop that converts weak angles into targeted data updates. Achieved +1.03 dB PSNR over Public LoRA.",
+      "description_zh": "融合 VLM 与 Agent 闭环渲染，定义 24 有界动作空间与内层质量门控，外层评测将弱视角转化为定向数据扩增。相比 Public LoRA 提升 +1.03 dB PSNR。",
+      "image": "/assets/images/project_showcase.png",
+      "tags": ["KDD Workshop Oral", "BAAI AI4Sci", "24-action Space", "VLM-as-Judge", "Blender", "LoRA Probe"],
+      "href": "/projects/dataevolver.html"
+    },
+    {
+      "id": "multitask-lora",
+      "title_en": "Multi-task Image Editing LoRA System",
+      "title_zh": "多任务图像编辑 LoRA 微调系统",
+      "type": "Generation System",
+      "eyebrow_en": "TeleStudio & TeleAI Internship",
+      "eyebrow_zh": "TeleStudio & TeleAI 实习成果",
+      "year": 2025,
+      "description_en": "Fine-tuned 30B Qwen-Image-Edit for object rotation, movement, insertion, and removal. Trained 11 angle-specific LoRA models (30°-180°), built a Preset LoRA curriculum, and used Additive Rehearsal to prevent forgetting.",
+      "description_zh": "基于 30B Qwen-Image-Edit 微调旋转、移动、插入与消除任务。训练 11 个视角特定 LoRA 模型 (30°-180°)，构建 Preset LoRA 课程学习与 Additive Rehearsal 机制克服灾难性遗忘。",
+      "image": "/assets/images/directions/spatial-intelligence.svg",
+      "tags": ["Qwen-Image-Edit", "11 LoRA Models", "Preset LoRA", "Additive Rehearsal", "H100 Distributed"],
+      "href": "/projects/"
+    },
+    {
+      "id": "youai-agent",
+      "title_en": "YouAI: Self-Evolving Multimodal UI Agent",
+      "title_zh": "YouAI：自演化多模态 UI 智能体",
+      "type": "Multimodal Agent",
+      "eyebrow_en": "Mobile Automation System",
+      "eyebrow_zh": "移动端自动化智能体系统",
+      "year": 2025,
+      "description_en": "Manager/Operator architecture based on Mobile-Agent-E for long-horizon mobile automation. Added persistent Tips and Shortcuts memory, achieving 86.9% satisfaction and 90.4% action accuracy on Mobile-Eval-E.",
+      "description_zh": "基于 Mobile-Agent-E 演进 Manager/Operator 架构，加入 Tips/Shortcuts 长期经验记忆库，在 Mobile-Eval-E 基准上达到 86.9% 满意度与 90.4% 动作准确率。",
+      "image": "/assets/images/directions/multimodal-learning.svg",
+      "tags": ["Mobile-Agent-E", "Manager/Operator", "Tips Memory", "Shortcuts", "Mobile-Eval-E"],
+      "href": "/projects/"
+    },
+    {
+      "id": "edu-eval-assistant",
+      "title_en": "Graduate Education Assessment Assistant",
+      "title_zh": "研究生教育质量主客观协同评估助手",
+      "type": "LLM Application",
+      "eyebrow_en": "RAG & PEFT Assisted Scoring",
+      "eyebrow_zh": "RAG 与 PEFT 辅助评分",
+      "year": 2024,
+      "description_en": "LLM-assisted educational scoring system with weighted subjective evaluation (correctness, logic, expression). Combined automatic objective grading with human-in-the-loop review and ChromaDB RAG.",
+      "description_zh": "LLM 辅助教育评估系统，包含正确性、逻辑性与表达清晰度的加权主观打分，结合客观题自动批改、人机协同复核与 ChromaDB RAG 检索。",
+      "image": "/assets/images/directions/scientific-ai.svg",
+      "tags": ["LLM Scoring", "RAG", "ChromaDB", "Human-in-the-loop", "PEFT"],
+      "href": "/projects/"
+    }
   ],
   "news": [
-    {"date":"2026-06","label":"June 2026","title":"AtlasWorld","text":"code and interactive demo released."},
-    {"date":"2026-03","label":"March 2026","title":"Sphere-native perception","text":"selected for an oral presentation."},
-    {"date":"2025-11","label":"November 2025","title":"MedField","text":"accepted to the dataset track."},
-    {"date":"2025-08","label":"August 2025","title":"Spatialfolio","text":"portfolio redesign launched."}
+    {
+      "date": "2026-05",
+      "label_en": "May 2026",
+      "label_zh": "2026年5月",
+      "title_en": "DataEvolver KDD Workshop Oral & arXiv Release",
+      "title_zh": "DataEvolver 获 AIDataSci (KDD Workshop) Oral 报告并发布 arXiv",
+      "text_en": "Paper selected for an Oral Presentation at AIDataSci 2026 (KDD 2026 Workshop) and released on arXiv:2605.01789.",
+      "text_zh": "论文被 KDD 2026 Workshop (AIDataSci 2026) 选为 Oral 报告展示，并在 arXiv:2605.01789 正式发布。"
+    },
+    {
+      "date": "2026-05",
+      "label_en": "May 2026",
+      "label_zh": "2026年5月",
+      "title_en": "BAAI Agent for Science Competition Poster Presentation",
+      "title_zh": "DataEvolver 获 2026 BAAI 大会 Agent for Science 现场海报展示",
+      "text_en": "DataEvolver received Poster Presentation recognition in the 2026 BAAI Conference Agent for Science Competition.",
+      "text_zh": "DataEvolver 在 2026 北京智源大会 Agent for Science 赛道获得现场海报展示资格并颁发证书。"
+    },
+    {
+      "date": "2026-03",
+      "label_en": "Mar 2026",
+      "label_zh": "2026年3月",
+      "title_en": "Joined TeleAI Data Algorithm Team",
+      "title_zh": "加入 TeleAI 数据算法团队开展 DataEvolver 研发",
+      "text_en": "Joined Institute of Artificial Intelligence (TeleAI) as a data algorithm intern leading DataEvolver.",
+      "text_zh": "加入中国电信人工智能研究院 (TeleAI) 担任数据算法实习生，主导 DataEvolver 核心研发。"
+    },
+    {
+      "date": "2025-09",
+      "label_en": "Sep 2025",
+      "label_zh": "2025年9月",
+      "title_en": "BUPT-TeleAI Excellent Engineer Program & Internship",
+      "title_zh": "入选 BUPT-TeleAI 卓越工程师计划并开展 AI 算法实习",
+      "text_en": "Admitted to the BUPT-TeleAI Joint M.S. Program and began AI algorithm internship on multi-task LoRA editing.",
+      "text_zh": "入选北京邮电大学 - 中国电信 TeleAI 联合培养硕士，开展多任务图像编辑 LoRA 微调系统研发。"
+    }
+  ],
+  "experience": [
+    {
+      "period_en": "2026.09 - 2029.07",
+      "period_zh": "2026.09 - 2029.07",
+      "title_en": "Beijing University of Posts and Telecommunications",
+      "title_zh": "北京邮电大学 (BUPT)",
+      "sub_en": "Incoming M.S. Student · Excellent Engineer Program (Jointly with TeleAI)",
+      "sub_zh": "待入学硕士研究生 · 卓越工程师联合培养计划 (与中国电信 TeleAI 联合培养)"
+    },
+    {
+      "period_en": "2026.03 - 2026.05",
+      "period_zh": "2026.03 - 2026.05",
+      "title_en": "Institute of Artificial Intelligence (TeleAI), China Telecom",
+      "title_zh": "中国电信人工智能研究院 (TeleAI)",
+      "sub_en": "Data Algorithm Intern · DataEvolver Lead Developer",
+      "sub_zh": "数据算法实习生 · DataEvolver 项目核心研发"
+    },
+    {
+      "period_en": "2025.09 - Present",
+      "period_zh": "2025.09 - 至今",
+      "title_en": "Institute of Artificial Intelligence (TeleAI), China Telecom",
+      "title_zh": "中国电信人工智能研究院 (TeleAI)",
+      "sub_en": "AI Algorithm Intern · Multi-task Image Editing LoRA Team",
+      "sub_zh": "AI 算法实习生 · 多任务图像编辑 LoRA 项目组"
+    },
+    {
+      "period_en": "2022.09 - 2026.07",
+      "period_zh": "2022.09 - 2026.07",
+      "title_en": "Beijing University of Posts and Telecommunications",
+      "title_zh": "北京邮电大学 (BUPT)",
+      "sub_en": "B.Eng. Candidate in Information Engineering · School of Artificial Intelligence",
+      "sub_zh": "信息工程工学学士 · 人工智能学院"
+    }
+  ],
+  "skills": [
+    {
+      "title_en": "Programming & AI Coding",
+      "title_zh": "编程与 AI 辅助开发",
+      "desc_en": "Python for deep learning & system pipelines; C++, Java; Spec-driven AI coding with Claude Code, Codex, and Agent workflows.",
+      "desc_zh": "精通 Python 深度学习与系统开发，熟悉 C++ / Java；熟练运用 Claude Code、Codex 等 AI Agent 工具进行规范驱动代码开发。"
+    },
+    {
+      "title_en": "Generative Vision & 3D Pipelines",
+      "title_zh": "生成式视觉与 3D 流水线",
+      "desc_en": "Diffusion, DiT, Qwen-Image-Edit, FLUX, Hunyuan3D 2.1, SAM3, Blender rendering, 3D object rotation, and scene compositing.",
+      "desc_zh": "熟悉 Diffusion / DiT / Qwen-Image-Edit / FLUX 模型架构，精通 Hunyuan3D 2.1、SAM3 与 Blender 自动化渲染与合成流水线。"
+    },
+    {
+      "title_en": "LoRA & PEFT Systems",
+      "title_zh": "LoRA 与高效参数微调",
+      "desc_en": "Preset LoRA curriculum learning, Additive Rehearsal, angle-specific adapters, capability disentanglement, and editing probes.",
+      "desc_zh": "擅长 Preset LoRA 课程学习、Additive Rehearsal 机制、多角度特定 Adapter 解耦与下游 LoRA Probe 客观质检评测。"
+    },
+    {
+      "title_en": "RL & Post-training",
+      "title_zh": "强化学习与 Post-training",
+      "desc_en": "On-Policy Distillation (OPD), Traj-MCPO, SFT + RL (GRPO, PPO, DPO), VLM-as-Judge multi-dimensional reward modeling.",
+      "desc_zh": "熟练掌握 On-Policy 蒸馏 (OPD)、Traj-MCPO、GRPO / PPO / DPO 策略优化及基于 VLM-as-Judge 的多维奖励函数构建。"
+    },
+    {
+      "title_en": "Multimodal Agents & Control",
+      "title_zh": "多模态 Agent 与反馈控制",
+      "desc_en": "Manager/Operator architectures, persistent Tips/Shortcuts memory, VLM quality gates, and anti-oscillation bounded parameter decay.",
+      "desc_zh": "掌握 Manager/Operator 分层架构、Tips/Shortcuts 长期记忆库、VLM 结构化诊断及防震荡有界动作空间控制。"
+    },
+    {
+      "title_en": "Distributed Training & Acceleration",
+      "title_zh": "分布式训练与算力工程",
+      "desc_en": "Accelerate, multi-node H100 parallel training/inference, mixed precision, memory optimization, and multi-GPU orchestration.",
+      "desc_zh": "具备多节点 H100 集群分布式训练与并行推理经验，熟悉 Accelerate、混合精度、显存优化与 GPU 负载均衡。"
+    }
   ]
 }
